@@ -1,8 +1,8 @@
 [
   {
     "id": "pbg_celebrity",
-    "name": "Celebrity",
-    "description": "You were a figure in the public eye. <i>Were you an actor? A singer? An artist? An athlete? A politician? The public face of a corporate or military advertising campaign?</i><br>In your old life, you couldn’t go anywhere without the paparazzi hovering nearby. <i>How are you adjusting to your new life as a pilot? Did you volunteer, or were you conscripted? Can you still practice your art, craft, or profession, or does the rigid military structure make it difficult to pull double-duty?</i>",
+    "name": "Celebridade",
+    "description": "Você era uma figura pública. <i>Você era um ator? Cantor? Artista? Atleta? Político? A face pública de uma corporação ou de uma campanha publicitária militar?</i><br>Na sua vida antiga, você não podia ir a lugar nenhum sem ter paparazzis por perto. <i>Como você está se ajustando à sua nova vida como piloto? Você se voluntariou ou foi recrutado? Você ainda pratica sua arte, ofício, ou profissão, ou a rígida estrutura militar torna difícil manter as duas obrigações?</i>",
     "skills": [
       "sk_charm",
       "sk_pull_rank",
@@ -12,8 +12,8 @@
   },
   {
     "id": "pbg_colonist",
-    "name": "Colonist",
-    "description": "You were a colonist on the frontier; one of the first generations to be born on a newly settled world. You’re used to the demands of frontier life and well-aware of the precarious position most homesteaders live in. <i>Why did you leave? Were you forced to flee, becoming a refugee? Did you choose to enlist?</i><br>And then there’s the home you left behind: <i>Is the colony still there? Your family? How familiar are you with the luxuries of core worlds? Do you find other cultures difficult to deal with, or are you fascinated by the wealth of humanity’s cultural expression? Do you carry reminders of home, or do you curse its name? Was your colony in a galactic backwater, or is it a fresh colony in a populated, high-traffic area of space? Where is your colony located?</i>",
+    "name": "Colono",
+    "description": "Você era um colono na fronteira, uma das primeiras gerações a nascer em um mundo recém-assentado. Você está acostumado às exigências de uma vida na fronteira e sabe bem da posição precária em que a maioria dos agricultores de subsistência vivem. <i>Por que você partiu? Você foi forçado a fugir, se tornando um refugiado? Você escolheu se alistar?</i><br>E há o lar que você deixou para trás. <i>A colônia ainda está lá? Sua família? O quão familiarizado você está com o luxo dos mundos do núcleo? Você acha outras culturas difíceis de lidar ou é fascinado pela riqueza de expressões culturais humanas? Você carrega lembranças de casa ou amaldiçoa seu nome? Sua colônia estava em um canto esquecido da galáxia ou era uma populosa nova colônia em uma área do espaço com alto tráfego? Onde sua colônia estava localizada?</i>",
     "skills": [
       "sk_word_on_the_street",
       "sk_spot",
@@ -23,8 +23,8 @@
   },
   {
     "id": "pbg_criminal",
-    "name": "Criminal",
-    "description": "You were a criminal: small-time, master, or something in between. <i>Did you work for corporate clients? A criminal organization? Yourself? Did you mug pedestrians in the dark underbelly of a massive city, or did you slip, unnoticed, into corporate databases to steal data? Did you do it for personal gain, or just to feed your family? How did you find yourself in this life, and how did you become a pilot? Did you operate with a code of honor? Were you loyal to a single family, a small crew, a politician, or an ideology? Did you operate in the shadows, or was your work carried out in the daylight, unafraid of consequences?</i><br>There must be a reason you decided to get out. <i>Was it a bad job, or maybe witness protection? Are your former employers or crew still around? What connections do they have, and how do they feel about you now? What – if anything – haunts you?</i><br>Note: for a more classic “Western” flavor, see the Outlaw Background.<i></i>",
+    "name": "Criminoso",
+    "description": "Você era um criminoso: peixe pequeno, chefe ou algo entre isso. <i>Você trabalhava para clientes corporativos? Uma organização criminosa? Para você mesmo? Você atacava pedestres nos becos de grandes cidades ou entrava despercebido em bases corporativas para roubar dados? Você fazia isso por ganho pessoal ou para alimentar sua familia? Como você se encontrou nessa vida, e como se tornou um piloto? Você operava com um código de honra? Você era leal a uma única família, pequena equipe, um político ou uma ideologia? Você operava nas sombras ou seu trabalho era feito à luz do dia, sem medo das consequências?</i><br>Deve existir uma razão que fez você decidir sair. <i>Foi um trabalho ruim ou talvez proteção à testemunha? Seus antigos empregadores ou equipe ainda estão por aí? Quais conexões eles têm e como eles se sentem em relação a você agora? O que — se algo — te atormenta?</i><br>Nota: para um aspecto mais \"Velho Oeste\", veja o Antecedente Fora da Lei.<i></i>",
     "skills": [
       "sk_threaten",
       "sk_apply_fists_to_faces",
@@ -34,8 +34,8 @@
   },
   {
     "id": "pbg_far_field_team",
-    "name": "Far-Field Team",
-    "description": "You were a member of a Union far-field team (FFT), working on the frontier and the edge of civilization to evaluate strange worlds and planetoids for anomalies, discoveries, and habitability. <i>What have you seen on the wild frontier? How many worlds have you traveled? Were you part of a small team, or a large one? Where is your homeworld?</i><br>Something must drive you to explore: <i>Is it a grail world you seek? An Eden among the stars? Was your interest in the frontier mystical, scientific, based on old-fashioned curiosity, or spurred on by something else? Maybe there was a legend you heard, out there in the dark, that you long to find, or that you’re terrified you might encounter? What secrets – if any – have you encountered on your long-range surveys? Do you remain in contact with your old team members, if they’re still alive?</i><br>As a former (or current) part of an FFT, you're Cosmopolitan: <i>When was “your time”? How separate do you feel from the passage of time?</i>",
+    "name": "Explorador de Campo Distante",
+    "description": "Você era membro de uma Equipe de Campo Distante (ECD) da União, trabalhando na fronteira e limite da civilização para avaliar mundos estranhos e planetoides em busca de anomalias, descobertas e habitabilidade. <i>O que você viu na fronteira selvagem? Por quantos mundos você viajou? Você era parte de uma equipe pequena ou grande? Onde fica seu mundo natal?</i><br>Alguma coisa o levou a explorar. <i>Você está em busca de um mundo sagrado? Um éden entre as estrelas? Seu interesse na fronteira foi místico, científico ou baseado na velha curiosidade, ou foi estimulado por alguma outra coisa? Talvez exista uma lenda que você escutou, lá fora no escuro, que você quer encontrar ou que tem medo de que possa encontrar? Quais segredos — se algum — você encontrou nas suas pesquisas de longo alcance? Você mantém contato com seus velhos companheiros de equipe, se eles ainda estiverem vivos?</i><br>Como um antigo (ou atual) membro de uma ECD, você é um Cosmopolita. <i>Quando foi \"seu tempo\"? O quão separado você se sente da passagem do tempo?</i>",
     "skills": [
       "sk_survive",
       "sk_investigate",
@@ -46,7 +46,7 @@
   {
     "id": "pbg_hacker",
     "name": "Hacker",
-    "description": "You specialized in information warfare and data espionage, either for your own gain or the benefit of your employers. To you, the omninet – the faster-than-light information web that connects Union worlds – is home. <i>How did you come to this life? Did you grow up plugged into the omninet, or did you come to it late? How well-versed are you in the omninet’s hidden places, tricks, and secrets? How notorious were you before you became a pilot? Do people still whisper your name? Do other hackers remember you, and are you celebrated or cursed among them?</i><br>It wasn’t just the omninet that you hacked, though. <i>How adept are you at manipulating other networks? Can you manipulate discrete systems, genetic code, or some other type of environment, digital or mechanical? What secrets have you gained access to?</i>",
+    "description": "Você se especializou em guerra de informação e espionagem de dados, tanto para benefício próprio ou de seus empregadores. Para você, a omninet - a rede de informações mais rápida que a luz que conecta os mundos da União - é sua casa. <i>Como você entrou nessa vida? Você cresceu plugado na omninet ou você entrou nela tarde? O quão bem versado é você nos lugares escondidos, truques e segredos da omninet? O quão notório você era antes de se tornar um piloto? As pessoas ainda sussurram seu nome? Outros hackers se lembram de você? Você é celebrado ou amaldiçoado entre eles?</i><br>Mas não era apenas a omninet que você hackeava. <i>O quão habilidoso você era em manipular outras redes? Você consegue manipular sistemas discretos, código genético ou algum outro tipo de interface, digital ou mecânica? A quais segredos você teve acesso?</i>",
     "skills": [
       "sk_act_unseen_or_unheard",
       "sk_get_a_hold_of_something",
@@ -56,8 +56,8 @@
   },
   {
     "id": "pbg_mechanic",
-    "name": "Mechanic",
-    "description": "Grease monkey, wrench, working joe; you were a mechanic prior to becoming a pilot. <i>Did you work in space, swaddled in an EVA rig, patching up damaged starships? Or were you planetside, tuning trucks and haulers in a motor pool? Did you repair battle-torn mechs, dreaming that you might one day pilot your own? Did you own a garage, or did you work for someone? Were you military, corporate, part of a caste, or a union member? How handy are you in the field? Is there a side project you've been working on?</i>",
+    "name": "Mecânico",
+    "description": "Macaco, chave, peão; você era um mecânico antes de se tornar um piloto. <i>Você trabalhava no espaço em um traje de atividade extraveicular, remendando naves danificadas? Ou você era de ficar em planetas, tunando caminhões e transportadores em uma linha de motores? Você consertava mechas destruídos em batalhas, sonhando em um dia pilotar um? Você possuía uma oficina ou trabalhava para outra pessoa? Você era militar, corporativo, parte de uma casta ou membro de sindicato? O quão bom é você em campo? Você está trabalhando em algum projeto pessoal?</i>",
     "skills": [
       "sk_hack_or_fix",
       "sk_get_somewhere_quickly",
@@ -67,8 +67,8 @@
   },
   {
     "id": "pbg_medic",
-    "name": "Medic",
-    "description": "You were a medical specialist in your old life. <i>How did you wind up piloting a mech? What was your specialty? Did you work in research, care, or trauma? Did you love the life and take your duty seriously, or did you see yourself as an organic mechanic?</i><br>You might have worked in a colony or on a core world, in private practice, for a corporation, or on a noble family’s payroll: <i>Did you operate a small frontier practice, or work in a blink station urgent care center, or in a massive hospital campus? Were you a whitecoat or an EMT? Is there a memory that haunts you, or one that gives you comfort?</i>",
+    "name": "Médico",
+    "description": "Você era um médico especialista na sua antiga vida. <i>Como você terminou pilotando um mecha? Qual era sua especialidade? Você trabalhava em pesquisa, atendimento ou trauma? Você amava a vida e levava seu dever a sério, ou se via como um mecânico orgânico?</i><br>Você pode ter trabalhado em uma colônia ou mundo do núcleo, de modo privado, para uma corporação ou na folha de pagamento de uma família nobre. <i>Você operava em uma pequena fronteira, ou trabalhava em um centro de emergência médica de um portão de lampejo, ou em um grande hospital universitário? Você era um jaleco branco ou paramédico? Tem alguma memória que te assombra ou uma que te conforta?</i>",
     "skills": [
       "sk_patch",
       "sk_assault",
@@ -78,8 +78,8 @@
   },
   {
     "id": "pbg_mercenary",
-    "name": "Mercenary",
-    "description": "As a soldier of fortune, you lived by the motto, “have gun, will travel.” You and your kit were available to the highest bidder. <i>Did you work alone or with a crew? Did your company have a ship? Was this when you started piloting mechs of your own? What was your code of honor, if you had one?</i><br>Something pushed you to the mercenary life: <i>Was it the promise of riches? Desire for power? Adventure? Desperation?</i><br>For some reason, you left that life behind: <i>Why? Was there a job that went bad, or one that really was that legendary “one last job”? Are your old company mates still kicking around? Was there a rival company, or other enemies you made? Do you remember that time fondly, or do you never speak of it?</i>",
+    "name": "Mercenário",
+    "description": "Como um soldado de fortuna, você viveu pelo lema: \"tenho arma, vou viajar\". Você e seu equipamento estavam disponíveis para quem pagasse mais. <i>Você trabalhava sozinho ou com uma equipe? Sua companhia tinha uma nave? Foi nessa época que começou a pilotar mechas por conta própria? Você tinha um código de honra? Qual era esse código?</i><br>Algo te levou a sair da vida de mercenário. <i>Foi a promessa de riquezas? Desejo de poder? Aventura? Desespero?</i><br>Por alguma razão, você deixou aquela vida para trás. <i>Por quê? Um trabalho deu errado, ou teve um que realmente foi um lendário \"último trabalho\"? Seus antigos companheiros ainda estão por ai? Você tinha uma companhia rival ou inimigos? Você se lembra daquele tempo com carinho ou prefere nunca falar sobre ele?</i>",
     "skills": [
       "sk_threaten",
       "sk_blow_something_up",
@@ -89,8 +89,8 @@
   },
   {
     "id": "pbg_nhp_specialist",
-    "name": "NHP Specialist",
-    "description": "You were closely involved in the study, creation, or maintenance of a prime non-human person. Nonhuman persons, or NHPs, are complex artificial intelligences. As a prime NHP, the one you were associated with was even more complex than most. <i>Did you interact with that entity like a scientist or engineer, or more like a priest or shaman? Do you have a personal connection to them, after all this time? How do clones of that NHP perceive you? And now that you’re a pilot, how do you feel about non-human intelligence?</i>",
+    "name": "Especialista em PNH",
+    "description": "Você esteve envolvido intimamente no estudo, criação ou manutenção de uma pessoa não humana primordial. Pessoa não humana, ou PNH, são inteligências artificiais complexas. Como uma PNH primordial, a que você estava associado era ainda mais complexa que a maioria. <i>Você interagiu com a entidade como um cientista ou engenheiro, ou mais como um sacerdote ou xamã? Você tem uma conexão pessoal com elas, depois de todo esse tempo? O que os clones dessa PNH acham de você? E agora, que você é um piloto, como você se sente em relação a inteligências não humanas?</i>",
     "skills": [
       "sk_stay_cool",
       "sk_read_a_situation",
@@ -100,8 +100,52 @@
   },
   {
     "id": "pbg_noble",
-    "name": "Noble",
-    "description": "You are a member of your world’s aristocracy, destined from birth to ascend to power. <i>From what authority does this birthright come? A god? An ancestor? An ancient text? A complex annual rotation? How is power passed down from one generation to the next?</i><br>Your noble status came from somewhere: <i>Are you the first in your family to receive a title of nobility, the last of your house, or the scion of a well-established line? Are you the heir, or just a middle child? What’s your relationship with your noble parents?</i><br>Whatever privileges you might have received at home, you found that Union disregards titles in its armed forces; your prior status is just background noise, unless you return home or belong to a group that recognizes nobility. <i>How did you take this change?</i>",
+    "name": "Nobre",
+    "description": "Você é membro da aristocracia do seu mundo, destinado desde nascença a ascender ao poder. <i>De que autoridade seu direito de nascença vem? Um deus? Um ancestral? Um texto antigo? Uma rotação anual complexa? Como o poder é passado de uma geração para a próxima?</i><br>Sua condição de nobre vem de algum lugar. <i>Você é o primeiro de sua familia a receber um título de nobreza, o último de sua casa, ou membro de uma linhagem bem estabelecida? Você é um herdeiro ou apenas filho do meio? Qual sua relação com seus pais nobres?</i><br>Quaisquer que sejam os privilégios que tenha recebido em casa, você descobriu que a União não se importa com títulos em suas forças armadas; sua posição social anterior é apenas plano de fundo, a menos que você retorne para casa ou faça parte de um grupo que reconheça sua nobreza. <i>Como você recebeu essa mudança?</i>",
+    "skills": [
+      "sk_pull_rank",
+      "sk_lead_or_inspire",
+      "sk_read_a_situation",
+      "sk_show_off"
+    ]
+  },
+  {
+    "id": "pbg_medic",
+    "name": "Médico",
+    "description": "Você era um médico especialista na sua antiga vida. <i>Como você terminou pilotando um mecha? Qual era sua especialidade? Você trabalhava em pesquisa, atendimento ou trauma? Você amava a vida e levava seu dever a sério, ou se via como um mecânico orgânico?</i><br>Você pode ter trabalhado em uma colônia ou mundo do núcleo, de modo privado, para uma corporação ou na folha de pagamento de uma família nobre. <i>Você operava em uma pequena fronteira, ou trabalhava em um centro de emergência médica de um portão de lampejo, ou em um grande hospital universitário? Você era um jaleco branco ou paramédico? Tem alguma memória que te assombra ou uma que te conforta?</i>",
+    "skills": [
+      "sk_patch",
+      "sk_assault",
+      "sk_read_a_situation",
+      "sk_stay_cool"
+    ]
+  },
+  {
+    "id": "pbg_mercenary",
+    "name": "Mercenário",
+    "description": "Como um soldado de fortuna, você viveu pelo lema: \"tenho arma, vou viajar\". Você e seu equipamento estavam disponíveis para quem pagasse mais. <i>Você trabalhava sozinho ou com uma equipe? Sua companhia tinha uma nave? Foi nessa época que começou a pilotar mechas por conta própria? Você tinha um código de honra? Qual era esse código?</i><br>Algo te levou a sair da vida de mercenário. <i>Foi a promessa de riquezas? Desejo de poder? Aventura? Desespero?</i><br>Por alguma razão, você deixou aquela vida para trás. <i>Por quê? Um trabalho deu errado, ou teve um que realmente foi um lendário \"último trabalho\"? Seus antigos companheiros ainda estão por ai? Você tinha uma companhia rival ou inimigos? Você se lembra daquele tempo com carinho ou prefere nunca falar sobre ele?</i>",
+    "skills": [
+      "sk_threaten",
+      "sk_blow_something_up",
+      "sk_take_control",
+      "sk_apply_fists_to_faces"
+    ]
+  },
+  {
+    "id": "pbg_nhp_specialist",
+    "name": "Especialista em PNH",
+    "description": "Você esteve envolvido intimamente no estudo, criação ou manutenção de uma pessoa não humana primordial. Pessoa não humana, ou PNH, são inteligências artificiais complexas. Como uma PNH primordial, a que você estava associado era ainda mais complexa que a maioria. <i>Você interagiu com a entidade como um cientista ou engenheiro, ou mais como um sacerdote ou xamã? Você tem uma conexão pessoal com elas, depois de todo esse tempo? O que os clones dessa PNH acham de você? E agora, que você é um piloto, como você se sente em relação a inteligências não humanas?</i>",
+    "skills": [
+      "sk_stay_cool",
+      "sk_read_a_situation",
+      "sk_invent_or_create",
+      "sk_investigate"
+    ]
+  },
+  {
+    "id": "pbg_noble",
+    "name": "Nobre",
+    "description": "Você é membro da aristocracia do seu mundo, destinado desde nascença a ascender ao poder. <i>De que autoridade seu direito de nascença vem? Um deus? Um ancestral? Um texto antigo? Uma rotação anual complexa? Como o poder é passado de uma geração para a próxima?</i><br>Sua condição de nobre vem de algum lugar. <i>Você é o primeiro de sua familia a receber um título de nobreza, o último de sua casa, ou membro de uma linhagem bem estabelecida? Você é um herdeiro ou apenas filho do meio? Qual sua relação com seus pais nobres?</i><br>Quaisquer que sejam os privilégios que tenha recebido em casa, você descobriu que a União não se importa com títulos em suas forças armadas; sua posição social anterior é apenas plano de fundo, a menos que você retorne para casa ou faça parte de um grupo que reconheça sua nobreza. <i>Como você recebeu essa mudança?</i>",
     "skills": [
       "sk_pull_rank",
       "sk_lead_or_inspire",
@@ -111,8 +155,8 @@
   },
   {
     "id": "pbg_outlaw",
-    "name": "Outlaw",
-    "description": "You came from humble beginnings, born on the edge of cultivated space or beneath the looming towers of core worlds – forgotten until you reached out and took what was owed. Some call you criminal, thief, or outlaw, but you just tell it as it is: if they hadn’t denied you bread, you wouldn’t have had to take it. <i>Were you a brute or a raconteur? A charmer or a monster? Were your actions motivated by ideology, need, desire, or some combination of those three? Who defined you as an “outlaw\", and who saw you as a hero? Is there a bounty on your head?</i>",
+    "name": "Fora da Lei",
+    "description": "Você veio de um início humilde, nascido no limite do espaço cultivado ou abaixo de enormes torres em mundos do núcleo esquecido até você sair e tomar o que lhe era devido. Alguns o chamam de criminoso, ladrão ou fora da lei, mas você simplesmente diz que é o que é: se eles não o tivessem negado seu pão, você não teria que ir tomá-lo. <i>Você era um bruto ou um trapaceiro? Charmoso ou monstruoso? Suas ações eram motivadas por ideologia, necessidade, desejo ou uma combinação dos três? Quem te definiu como um \"fora da lei\" e quem te via como herói? Existe um prêmio pela sua cabeça?</i>",
     "skills": [
       "sk_show_off",
       "sk_take_someone_out",
@@ -122,8 +166,8 @@
   },
   {
     "id": "pbg_penal_colonist",
-    "name": "Penal Colonist",
-    "description": "A long time ago, you were exiled to a penal colony for a sentence of hard labor. When the Third Committee abolished all penal colonies, your prison-planet was – in theory – “liberated”. Unfortunately, nothing much changed until Union’s relief ships finally arrived. Now free in practice as well as theory, places that had once been off-limits were made open to you: <i>Did you stay for a time? Or did you choose to leave, heading for the stars or trying to find your way back home? Were you guilty of your crimes, or unjustly condemned?</i><br>Penal colonies were harsh, unforgiving environments: <i>Was yours monitored by some authority, or was it relegated to anarchy even before Union's abolition of the system? Was there some kind of rudimentary society there? Did you have friends and enemies there, and did any of them make it off-world? What about your family – did you have one before your sentence? What has become of them, or do you not know?</i>",
+    "name": "Colono Penal",
+    "description": "Muito tempo atrás, você foi exilado a uma colônia penal para uma sentença de trabalho forçado. Quando o Terceiro Comitê aboliu todas as colônias penais, seu planeta prisão foi – em teoria – \"liberado\". Infelizmente, nada mudou muito até que as naves de socorro da União finalmente chegassem. Agora livre tanto na prática quanto na teoria, lugares que eram fora dos limites foram abertos para você. <i>Você ficou por um tempo? Ou escolheu partir, indo para as estrelas ou tentando encontrar seu caminho de volta para casa? Você era culpado dos seus crimes ou foi condenado injustamente?</i><br>Colônias penais eram ambientes rigorosos e sem misericórdia. <i>Você era monitorado por alguma autoridade ou a colônia já era submetida à anarquia mesmo antes da abolição da União do sistema? Havia algum tipo de sociedade rudimentar lá? Você tinha amigos ou inimigos lá, e alguns deles saíram do mundo? E sua família – você tinha alguma antes da sua sentença? O que aconteceu com eles? Ou você não sabe?</i>",
     "skills": [
       "sk_survive",
       "sk_apply_fists_to_faces",
@@ -133,8 +177,8 @@
   },
   {
     "id": "pbg_priest",
-    "name": "Priest",
-    "description": "You were a priest in your old life, either from a large, pan-galactic religion, or a smaller sect. <i>Were you a hermit? Did you live celibate in a monastery? Did you wear simple cloth robes, or majestic vestments? What restrictions were placed upon you by your church? What manner of respect was afforded to you as a person of the cloth, and was it your choice to become one? How did you come to serve as a pilot?</i><br>There are churches everywhere, each unique in their own ways. <i>Were you a member of a prominent religion, or a secretive, outlawed one? Did you preach a Terran faith, born on Cradle and carried for millennia since? Or was yours a Cosmopolitan spirituality, one from the stars and the void of interstellar space? Perhaps you ministered to a small flock of an obscure sect out on the frontier, or in the urban canyons of a core world? Have you kept your faith, or lost it?</i>",
+    "name": "Sacerdote",
+    "description": "Você era um sacerdote na sua vida antiga, de uma grande religião pan-galáctica ou uma seita menor. <i>Você era um eremita? Vivia em celibato em um monasterio? Vestia túnicas simples ou vestimentas majestosas? Quais eram as restrições impostas sobre você pela igreja? Que tipo de respeito era dado a você como uma pessoa de batina? Foi sua escolha se tornar um sacerdote? Como você acabou servindo como piloto?</i><br>Existem igrejas em todo lugar, cada uma única em seu próprio modo. <i>Você era membro de uma religião proeminente, ou de uma secreta e proibida? Você pregava uma fé terráquea, nascida no Berço e continuada por milênios? Ou a sua era uma espiritualidade Cosmopolitana, vinda das estrelas e do vazio do espaço interestelar? Talvez você tenha ministrado para um pequeno rebanho de uma seita obscura na fronteira ou nos cânions urbanos de um mundo do núcleo? Você manteve sua fé ou a perdeu?</i>",
     "skills": [
       "sk_read_a_situation",
       "sk_stay_cool",
@@ -144,8 +188,8 @@
   },
   {
     "id": "pbg_scientist",
-    "name": "Scientist",
-    "description": "You were a scientist – private or public, working in the lab or the field. <i>What was your area of expertise, and for how long have you practiced it? Where did you study, and what’s your relationship with that institution? Do you have rivals, and are you well-known or relatively obscure? How did your home society perceive science? How did you become a pilot?</i><br><i>Importantly, did you work with a powerful manufacturer like Harrison Armory, Smith-Shimano, or IPS-N? Or did you delve into the uncanny, working in secret with a small, dedicated HORUS cell? What secrets do you know?</i>",
+    "name": "Cientista",
+    "description": "Você era um cientista — trabalhando no laboratório ou no campo, em instituição pública ou privada. <i>Qual era a sua área de especialidade e por quanto tempo você a praticou? Onde você estudou e qual é a sua relação com essa instituição? Você tem rivais? Eles são bem conhecidos ou relativamente anônimos? Como sua sociedade natal percebe a ciência? Como você se tornou um piloto?</i><br><i>Importante, você trabalhou para um fabricante poderoso como a Arsenal Harrison, Smith-Shimano ou EIP-EN? Ou mergulhou no estranho, trabalhando em segredo em um pequeno grupo dedicado à HORUS? Quais segredos você conhece?</i>",
     "skills": [
       "sk_investigate",
       "sk_invent_or_create",
@@ -155,8 +199,8 @@
   },
   {
     "id": "pbg_soldier",
-    "name": "Soldier",
-    "description": "Grunt. GI. Ox. Poilu. Man-at-Arms. You were a soldier of the rank and file, serving in a planetary defense force, local militia, national army, or royal guard. <i>How long did you serve before Union called you up? What kind of specialty did you train for? Have you seen combat before, or are you green? Were you a volunteer, a conscript, or a member of a warrior caste? Is soldiering a proud family, civic, or religious tradition, or a life that you regret? Where are the other soldiers from your old squad, and what is your relationship with them like now?</i>",
+    "name": "Soldado",
+    "description": "Bucha de canhão. Bruto. Boi. Praça. Homem de armas. Você era um soldado raso, servindo em uma força de defesa planetária, milícia local, exército nacional ou guarda real. <i>Por quanto tempo você serviu antes da União te chamar? Que tipo de especialidade você treinou? Você já viu combate ou ainda é inexperiente? Você se voluntariou, foi recrutado ou é membro de uma casta militar? Ser soldado é uma orgulhosa tradição familiar, cívica ou religiosa, ou uma vida da qual você se arrepende? Onde estão os outros soldados do seu antigo esquadrão e qual é sua relação com eles agora?</i>",
     "skills": [
       "sk_assault",
       "sk_blow_something_up",
@@ -166,8 +210,8 @@
   },
   {
     "id": "pbg_spaceborn",
-    "name": "Spaceborn",
-    "description": "You grew up on a space station, in tight quarters and a small community, surrounded always by the unforgiving hard vacuum of space. <i>Were resources scarce, or plentiful? Was your station isolated or was it a local (or galactic!) hub? Was it parked in the endless night of deep space, or in orbit above a planet, moon, or another stellar body? Was it entirely manufactured, or was it built into an asteroid or moon?</i><br>No two stations are alike. <i>Did you grow up watching great ships dock and depart – exposed to the thousands of languages and cultures of the galaxy, dreaming of exploration – or did you grow up in dark, rocky halls, ignorant of the galaxy outside? In short, what was your life like, why did you leave, and can you go back?</i>",
+    "name": "Espaçonato",
+    "description": "Você cresceu em uma estação espacial, em quartos apertados e uma pequena comunidade, cercados sempre pelo implacável e absoluto vácuo do espaço. <i>Recursos eram escassos ou abundantes? Sua estação era isolada ou era um polo local (ou galático!)? Ela estava estacionada na noite infinita do espaço profunda ou em órbita acima de um planeta, lua ou outro corpo celeste? Ela era inteiramente fabricada ou foi construída em um asteroide ou lua?</i><br>Nenhuma estação é igual a outra. <i>Você cresceu vendo grandes naves aportarem e partirem exposto a milhares de línguas e culturas da galáxia, sonhando com exploração ou cresceu em corredores escuros e rochosos, ignorante sobre a galáxia ao lado de fora? Em resumo, como era sua vida, por que você partiu? Você ainda pode voltar?</i>",
     "skills": [
       "sk_survive",
       "sk_hack_or_fix",
@@ -177,8 +221,8 @@
   },
   {
     "id": "pbg_spec_ops",
-    "name": "Spec Ops",
-    "description": "You might have been a spy or assassin, working alone, or maybe you were part of an elite unit, operating behind enemy lines with little-to-no support, equipped with the best equipment your commanders trusted you with.<i></i><br>Your missions were long, dangerous, and never publicized. If soldiers are hammers, you were a scalpel. Whatever organization you served, it was spoken only in whispers around military barracks and academies both. <i>What work did you do that no one knows was you or your unit? How close has the galaxy come to all-out war? Where have you operated? How old are you – really? What secrets do you know? Where is the rest of your team?</i>",
+    "name": "Agente de Operações Especiais",
+    "description": "Você pode ter sido um espião ou assassino, trabalhando sozinho ou como parte de uma unidade de elite, operando atrás de linhas inimigas com pouco ou nenhum suporte, equipado com os melhores equipamentos que seus comandantes confiavam a você.<i></i><br>Suas missões eram longas, perigosas e nunca anunciadas. Se soldados são martelos, você era um bisturi. Independente da organização à qual você serviu, ela era falada apenas em sussurros, tanto nos quartéis quanto nas academias militares. <i>Qual trabalho você fez que ninguém sabe que foi você ou sua unidade? O quão perto a galáxia chegou de uma guerra total? Onde você operou? O quão velho você é — de verdade? Quais segredos você sabe? Onde está o resto da sua equipe?</i>",
     "skills": [
       "sk_act_unseen_or_unheard",
       "sk_take_someone_out",
@@ -188,8 +232,8 @@
   },
   {
     "id": "pbg_super_soldier",
-    "name": "Super Soldier",
-    "description": "You are the result of a corporate or state project intended to create better soldiers using biological enhancement, gene therapy, neurological enhancement, or even just extreme conditioning. <i>Were you raised from birth to become what you are, or did you volunteer as an adult for a super-soldier program? Are you one of the countless “super soldiers” to be produced by Harrison Armory’s facsimile-cloning programs? Was the project sanctioned or not? Did it succeed? Have you tested your abilities in the field, or are you unproven and eager to see what you can do?</i><br>Under the Third Committee, fewer programs like the one that created you still operate: <i>Are you happy about that, or do you think it makes Union weak? What is your relationship to your makers? Is there a family that doesn't know you exist? Or are you from a line of mass-pro‐ duced siblings? Were you liberated, did you surrender, or are you still in the service of the organization or entity you were made to serve?</i>",
+    "name": "Super Soldado",
+    "description": "Você é resultado de um projeto estatal ou corporativo cujo objetivo era criar soldados melhorados usando aprimoramentos biológicos e neurológicos, terapia de genes ou até mesmo apenas condicionamento extremo. <i>Você foi criado desde o nascimento para se tornar o que é, ou você se voluntariou já adulto para um programa de super soldado? Você é dos inúmeros 'super soldados' a serem produzidos pelo programa de clonagem fac-símile da Arsenal Harrison? O projeto era sancionado ou não? Ele foi um sucesso? Você já testou suas habilidades no campo ou ainda não se provou e está ansioso para ver o que pode fazer?</i><br>Sob o Terceiro Comitê, poucos programas como o que te criou ainda operam. <i>Você está feliz ou acha que isso torna a União fraca? Qual sua relação com seus criadores? Existe uma família que não sabe que você existe? Ou você vem de uma linha de irmãos produzidos em massa? Você foi liberado, se rendeu ou ainda está a serviço da organização ou entidade que você foi criado para servir?</i>",
     "skills": [
       "sk_apply_fists_to_faces",
       "sk_get_somewhere_quickly",
@@ -199,8 +243,8 @@
   },
   {
     "id": "pbg_starship_pilot",
-    "name": "Starship Pilot",
-    "description": "You flew a starship – civilian, corporate, military or otherwise. You may have piloted a freighter, a fighter, a shuttle, or a larger ship. <i>Did you have a regular run, or did you fly anywhere? Were you a member of a crew, or did you have one of your own? What kind of flying did you do and what eventually happened to your ship? Did you stick to low and mid-orbit shuttle runs?</i><br>Being a pilot is as much a lifestyle as it is a profession: <i>What was your callsign, and were you known or obscure? Was there a rival service, pilot, or group of pilots that you had friction with? Have you worked with NHPs or flown in combat? Have you ever seen anything strange out in interstellar space or the total void of blinkspace?</i>",
+    "name": "Piloto de Espaçonave",
+    "description": "Você pilotava uma espaçonave – civil, corporativa, militar ou outra. Você pode ter pilotado um cargueiro, um caça, um transportador ou uma nave maior. <i>Você tinha um trajeto regular ou voava para qualquer lugar? Você era membro de uma tripulação ou tinha a sua própria? Que tipo de voo você fazia e o que aconteceu com sua nave? Você pilotou apenas em trajetos de transporte de baixa e média órbita?</i><br>Ser um piloto é tanto um estilo de vida quanto uma profissão. <i>Qual era seu codinome? Você era conhecido ou anônimo? Existia um serviço, piloto ou grupo de pilotos rivais com os quais você tinha atrito? Você trabalhou com PNHs ou voou em combate? Você já viu algo estranho no espaço interestrelar ou no vazio total do espaço lampejo?</i>",
     "skills": [
       "sk_get_somewhere_quickly",
       "sk_show_off",
@@ -210,8 +254,8 @@
   },
   {
     "id": "pbg_worker",
-    "name": "Worker",
-    "description": "At the end of the day, empire only functions when labor clocks in. Labor mines the raw materials; labor fashions stone and metal and organic matter into bolts and screws and glue; labor designs the patterns for printers; labor shapes and welds, hammers and builds. Without the labor of trillions, all progress would grind to a halt. <i>Before you set down the wrench and picked up a helm, what kind of work did you do? Did you work in the fields, factories, shipyards, mines, or somewhere else? What was your life like before you began training as a pilot? Why did you leave? Will you return? Was there a project you worked on that you're especially proud of? Do you have an old crew still working on the clock? What world did you call home, and what were the working conditions there?</i>",
+    "name": "Trabalhador",
+    "description": "No fim das contas, impérios só funcionam quando os trabalhadores batem ponto. O trabalho minera matérias-primas; o trabalho transforma pedra, metal e matéria orgânica em balas, parafusos e cola; trabalho cria os padrões de impressão para as impressoras; trabalho molda e solda, martela e constrói. Sem o trabalho de trilhões, todo o progresso para. <i>Antes de soltar sua chave-inglesa e pegar um leme, que tipo de trabalho você fazia? Você trabalhava nos campos, fábricas, estaleiros, minas ou alguma outra coisa? Como era sua vida antes de você começar a treinar como um piloto? Por que você partiu? Você retornará? Teve algum projeto em que você trabalhou e do qual se orgulha? Você ainda tem uma antiga equipe que continua batendo ponto? Qual mundo você chamava de casa e quais eram as condições de trabalho lá?</i>",
     "skills": [
       "sk_word_on_the_street",
       "sk_stay_cool",

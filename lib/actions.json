@@ -1,80 +1,80 @@
 [
   {
     "id": "act_move",
-    "name": "Move",
-    "activation": "Move",
-    "terse": "Move your character up to its Speed in any direction.",
-    "detail": "On their turn, characters can always move spaces equal to their SPEED, in addition to any other actions. This is called a standard move to distinguish it from movement granted by systems or talents.<br>A character only counts as moving if they move 1 or more spaces.<br>Characters can move into any adjacent space, even diagonally, as long as the space isn’t occupied by an obstruction (and is one that they would be able to move in – characters can't move straight up unless they can fly, for example). There are several factors that can affect movement, which are detailed here.",
+    "name": "Movimento",
+    "activation": "Movimento",
+    "terse": "Mova seu personagem até a sua Velocidade em qualquer direção.",
+    "detail": "Em seu turno, os personagens podem sempre mover uma quantidade de espaços igual à sua VELOCIDADE, além de qualquer outra ação. Isso é chamado de movimento padrão para distinguir do movimento fornecido por sistemas e talentos.<br>Um personagem só conta como movendo se mover-se 1 ou mais espaços[cite: 1937].<br>Personagens podem se mover para dentro de qualquer espaço adjacente, mesmo diagonalmente, desde que o espaço não esteja ocupado por uma obstrução (e que seja um para o qual normalmente poderiam se mover - por exemplo, personagens não podem mover-se direto para cima, a menos que possam voar). Existem diversos fatores que podem afetar o movimento, detalhados aqui.",
     "pilot": true,
     "mech": true,
     "hide_active": true
   },
   {
     "id": "act_overcharge",
-    "name": "Overcharge",
-    "activation": "Free",
-    "terse": "Overcharging immediately allows you to make any quick action of your choice as a Free Action, even one you already made this turn.",
-    "detail": "When you OVERCHARGE, you briefly push your mech beyond factory specifications for a tactical advantage. Moments of intense action won’t tax your mech’s systems too much, but sustained action beyond prescribed limits takes a toll.<br>Once per turn, you can OVERCHARGE your mech, allowing you to make any quick action as a free action – even actions you have already taken this turn.<br>The first time you OVERCHARGE, take 1 heat.<br>The second time you OVERCHARGE, take 1d3 heat.<br>The third time, take 1d6 heat, and each time thereafter take 1d6+4 heat.<br>A FULL REPAIR resets this counter.",
+    "name": "Sobrecarregar",
+    "activation": "Livre",
+    "terse": "SOBRECARREGAR permite que você realize imediatamente qualquer ação rápida de sua escolha como uma Ação Livre, mesmo uma que você já tenha feito neste turno.",
+    "detail": "Quando SOBRECARREGAR, você brevemente leva seu mecha além das especificações de fábrica para receber uma vantagem tática. Momentos de ação intensa não vão taxar muito os sistemas do mecha, mas ação constante além dos limites prescritos tem seu preço.<br>Uma vez por turno, você pode SOBRECARREGAR seu mecha, permitindo fazer qualquer ação rápida como uma ação livre – mesmo que sejam ações que já foram feitas neste turno.<br>Na primeira vez que SOBRECARREGAR, você sofre 1 de calor.<br>Na segunda vez que SOBRECARREGAR, você sofre 1d3 de calor.<br>Na terceira vez, você sofre 1d6 de calor, e toda vez após isso você sofre $1d6+4$ de calor.<br>Um REPARO COMPLETO reinicia essa contagem.",
     "synergy_locations": [
       "overcharge"
     ],
     "confirm": [
-      "REACTOR LIMITER DISABLED. CORE TEMPERATURES RISING."
+      "LIMITADOR DO REATOR DESATIVADO. TEMPERATURAS DO NÚCLEO AUMENTANDO."
     ]
   },
   {
     "id": "act_skirmish",
-    "name": "Skirmish",
-    "activation": "Quick",
-    "terse": "Attack with a single weapon. In addition to your primary attack, you may also attack with a different Auxiliary weapon on the same mount.",
-    "detail": "When you SKIRMISH, you attack with a single weapon.<br>To SKIRMISH, choose a weapon and a valid target within RANGE (or THREAT) then make an attack.<br>• In addition to your primary attack, you may also attack with a different AUXILIARY weapon on the same mount. That weapon doesn’t deal bonus damage.<br>• SUPERHEAVY weapons are too cumbersome to use in a SKIRMISH, and can only be fired as part of a BARRAGE."
+    "name": "Alvejar",
+    "activation": "Rápida",
+    "terse": "Ataque com uma única arma. Além do seu ataque primário, você também pode atacar com uma arma AUXILIAR diferente que esteja no mesmo encaixe.",
+    "detail": "Quando ALVEJAR, você ataca com uma única arma.<br>Para ALVEJAR, escolha uma arma e um alvo válido dentro do ALCANCE (ou AMEAÇA) e então faça um ataque.<br>• Além do seu ataque primário, você também pode atacar com uma arma AUXILIAR diferente que esteja no mesmo encaixe. Essa arma não causa dano bônus.<br>• Armas SUPERPESADAS são volumosas demais para usar com ALVEJAR, e só podem ser disparadas como parte de uma BARRAGEM."
   },
   {
     "id": "act_boost",
-    "name": "Boost",
-    "activation": "Quick",
-    "terse": "Take an extra movement of at least 1 space, up to your SPEED.",
-    "detail": "When you BOOST, you move at least 1 space, up to your SPEED. This allows you to make an extra movement, on top of your standard move. Certain talents and systems can only be used when you BOOST, not when you make a standard move.",
+    "name": "Impulsionar",
+    "activation": "Rápida",
+    "terse": "Faça um movimento extra de pelo menos 1 espaço, até a sua VELOCIDADE.",
+    "detail": "Quando IMPULSIONAR, Você se move pelo menos 1 espaço, até a sua VELOCIDADE. Isso permite que você faça um movimento adicional além do seu movimento padrão. Certos talentos e sistemas só podem ser usados quando você usar IMPULSIONAR, não quando fizer um movimento padrão.",
     "synergy_locations": [
       "boost"
     ],
     "confirm": [
-      "POWER REDIRECTED."
+      "ENERGIA REDIRECIONADA."
     ],
     "mech": true,
     "pilot": true
   },
   {
     "id": "act_ram",
-    "name": "Ram",
-    "activation": "Quick",
-    "terse": "Attempt to knock down or knock back your target. On a success the target is knocked Prone and you may choose to knock them back one space.",
-    "detail": "When you RAM, you make a melee attack with the aim of knocking a target down or back.<br>To RAM, make a melee attack against an adjacent character the same SIZE or smaller than you. On a success, your target is knocked PRONE and you may also choose to knock them back by one space, directly away from you.",
+    "name": "Empurrar",
+    "activation": "Rápida",
+    "terse": "Tente derrubar ou empurrar um alvo. Em um sucesso, o alvo fica PROSTRADO e você pode escolher empurrá-lo um espaço para trás.",
+    "detail": "Quando EMPURRAR, você faz um ataque corpo a corpo com o objetivo de derrubar ou empurrar um alvo.<br>Para EMPURRAR, faça um ataque corpo a corpo contra um personagem adjacente do mesmo TAMANHO ou menor que você. Se você for bem-sucedido, seu alvo fica PROSTRADO e você pode escolher empurrá-lo um espaço para trás, na direção oposta.",
     "synergy_locations": [
       "ram"
     ],
     "confirm": [
-      "MANEUVER CONFIRMED.",
-      "WARNING: PROXIMITY.",
-      "WARNING: COLLISION IMMINENT"
+      "MANOBRA CONFIRMADA.",
+      "AVISO: PROXIMIDADE.",
+      "AVISO: COLISÃO IMINENTE"
     ]
   },
   {
     "id": "act_grapple",
-    "name": "Grapple",
-    "activation": "Quick",
-    "terse": "Attempt to grab on your target, potentially immobilizing it or riding it.",
-    "detail": "When you GRAPPLE, you try to grab hold of a target and overpower them – disarming, subduing, or damaging them so they can’t do the same to you.<br>To GRAPPLE, choose an adjacent character and make a melee attack. On a hit:<br>• both characters become ENGAGED;<br>• neither character can BOOST or take reactions for the duration of the grapple;<br>• the smaller character becomes IMMOBILIZED but moves when the larger party moves, mirroring their movement. If both parties are the same SIZE, either can make contested HULL checks at the start of their turn: the winner counts as larger than the loser until this contest is repeated.<br>A GRAPPLE ends when:<br>• either character breaks adjacency, such as if they are knocked back by another effect;<br>• the attacker chooses to end the grapple as a free action;<br>• The defender breaks free by succeeding on a contested HULL check as a quick action.<br>If a GRAPPLE involves more than two characters, the same rules apply, but when counting SIZE, add together the SIZE of all characters on each side. For example, if two SIZE 1 allied characters are grappling a single SIZE 2 enemy, the allied characters count as a combined SIZE 2 and can try to drag their foe around.",
+    "name": "Agarrar",
+    "activation": "Rápida",
+    "terse": "Tente segurar um alvo, potencialmente o imobilizando ou montando nele.",
+    "detail": "Quando AGARRAR, você tenta segurar um alvo e sobrepujá-lo – desarmando, subjugando ou causando dano a ele para que não possa fazer o mesmo a você.<br>Para AGARRAR, escolha um personagem adjacente e faça um ataque corpo a corpo. Em um acerto:<br>• ambos os personagens ficam ENGAJADOS;<br>• nenhum dos personagens pode IMPULSIONAR ou usar reações pela duração do agarrão;<br>• o personagem menor fica IMOBILIZADO, mas se move quando o personagem maior se mover, espelhando seus movimentos. Se ambos os lados forem do mesmo TAMANHO, ambos podem fazer um teste disputado de CASCO no início dos seus turnos; o vencedor conta como maior que o perdedor até que o teste seja repetido.<br>AGARRAR termina quando:<br>• qualquer um dos personagens quebrar adjacência, como quando ambos são empurrados por outro efeito;<br>• o atacante escolhe terminar o agarrão como uma ação livre;<br>• o defensor se libertar sendo bem-sucedido em um teste disputado de CASCO como uma ação rápida.<br>Se um AGARRAR envolver mais que dois personagens, as mesmas regras se aplicam, mas quando contar o TAMANHO, some o TAMANHO de todos os personagens de cada lado. Por exemplo, se dois personagens aliados TAMANHO 1 estiverem agarrando um único inimigo TAMANHO 2, os personagens aliados contam como TAMANHO 2 combinado e podem tentar arrastar seu inimigo.",
     "synergy_locations": [
       "grapple"
     ]
   },
   {
     "id": "act_quick_tech",
-    "name": "Quick Tech",
-    "activation": "Quick",
-    "terse": "Perform quick electronic warfare or systems-boosting activities.",
-    "detail": "When you use QUICK TECH, you engage in electronic warfare, countermeasures, and other technical actions, often aided by a mech’s powerful computing and simulation cores.<br>Each time you take this action, you choose an option from the QUICK TECH list. All mechs have access to these options, but some systems enhance them or make new options available.<br>Unlike other quick actions, QUICK TECH can be taken more than once per turn; however, a different option must be chosen every time, unless specified otherwise or granted as a free action.",
+    "name": "Programar Rápido",
+    "activation": "Rápida",
+    "terse": "Realize ações rápidas de guerra eletrônica ou de reforço de sistemas.",
+    "detail": "Quando usar PROGRAMAR RÁPIDO, você engaja em guerra eletrônica, contramedidas e outras ações técnicas, geralmente ajudado pelos poderosos núcleos computacionais e de simulação de um mecha.<br>Sempre que usar essa ação, escolha uma opção da lista de PROGRAMAR RÁPIDO. Todos os mechas têm acesso a essas opções, mas alguns sistemas as melhoram ou disponibilizam novas opções.<br>Diferente de outras ações rápidas, PROGRAMAR RÁPIDO pode ser usada mais de uma vez por turno; entretanto, uma opção diferente deve ser escolhida a cada vez, exceto se especificado de outra forma ou concedido como uma ação livre.",
     "ignore_used": true,
     "synergy_locations": [
       "quick_tech"
@@ -82,84 +82,84 @@
   },
   {
     "id": "act_bolster",
-    "name": "Bolster",
-    "activation": "Quick Tech",
-    "terse": "Enhance another character’s systems.",
-    "detail": "When you BOLSTER, you use your mech’s formidable processing power to enhance another character’s systems.<br>To BOLSTER, choose a character within SENSORS. They receive +2 Accuracy on the next skill check or save they make between now and the end of their next turn. Characters can only benefit from one BOLSTER at a time.",
+    "name": "Reforçar",
+    "activation": "Programar Rápido",
+    "terse": "Melhore os sistemas de outro personagem.",
+    "detail": "Quando REFORÇAR, você usa o formidável poder de processamento de seu mecha para melhorar os sistemas de outro personagem.<br>Para REFORÇAR, escolha um personagem ao alcance dos SENSORES. Ele recebe +2 de PRECISÃO no próximo teste de perícia ou salvamento que fizer entre agora e o final do próximo turno dele. Personagens só podem se beneficiar de um REFORÇAR por vez.",
     "synergy_locations": [
       "bolster"
     ],
     "confirm": [
-      "UPLINK ESTABLISHED.",
-      "PARALLELIZING COMBAT ALGORITHMS"
+      "UPLINK ESTABELECIDO.",
+      "PARALELIZANDO ALGORITMOS DE COMBATE"
     ]
   },
   {
     "id": "act_scan",
-    "name": "Scan",
-    "activation": "Quick Tech",
-    "terse": "Perform a deep scan on an enemy",
-    "detail": "When you SCAN, you use your mech’s powerful sensors to perform a deep scan on an enemy.<br>To SCAN, choose a character or object within SENSORS and line of sight, then ask the GM for one of the following pieces of information, which they must answer honestly:<br>• Your target’s weapons, systems, and full statistics (HP, SPEED, EVASION, ARMOR, MECH SKILLS, and so on).<br>• One piece of hidden information about the target, such as confidential cargo or data, current mission, the identity of the pilot, and so on.<br>• Generic or public information about the target that can be pulled from an info bank or records, such as the model number of a mech.<br>Any information gathered is only current at the time of the SCAN – if the target later takes damage, for instance, you don’t receive an update.",
+    "name": "Escanear",
+    "activation": "Programar Rápido",
+    "terse": "Realize um escaneamento profundo em um inimigo.",
+    "detail": "Quando ESCANEAR, você usa os poderosos sensores de seu mecha para realizar um escaneamento profundo em um inimigo.<br>Para ESCANEAR, escolha um personagem ou objeto ao alcance dos SENSORES e na linha de visão, e então pergunte ao MJ uma das seguintes informações, que ele deve responder honestamente:<br>• Armas, sistemas e estatísticas completas (PV, VELOCIDADE, EVASÃO, ARMADURA, PERÍCIAS DE MECHA e assim por diante) de seu alvo.<br>• Uma informação sigilosa sobre o alvo, como carga ou dados confidenciais, missão atual, a identidade do piloto e assim por diante.<br>• Informação genérica ou pública sobre o alvo que pode ser retirada de bancos de informação ou registros, como o número do modelo de um mecha.<br>As informações coletadas são as atuais na hora que ESCANEAR – se o alvo sofrer dano depois, por exemplo, você não recebe uma atualização.",
     "synergy_locations": [
       "scan"
     ],
     "confirm": [
-      "ESTABLISHING TARGET LOCK.",
-      "LOCK CONFIRMED. FIRING SOLUTIONS CALCULATED."
+      "ESTABELECENDO TRAVA DE ALVO.",
+      "TRAVA CONFIRMADA. SOLUÇÕES DE DISPARO CALCULADAS."
     ]
   },
   {
     "id": "act_lockon",
-    "name": "Lock On",
-    "activation": "Quick Tech",
-    "terse": "Digitally mark a target",
-    "detail": "When you LOCK ON, you digitally mark a target, lighting them up for your teammates’ targeting systems and exposing weak points.<br>To LOCK ON, choose a character within SENSORS and line of sight. They gain the LOCK ON condition. Any character making an attack against a character with LOCK ON may choose to gain +1 Accuracy on that attack and then clear the LOCK ON condition after that attack resolves. This is called consuming LOCK ON.",
+    "name": "Travar Mira",
+    "activation": "Programar Rápido",
+    "terse": "Marque um alvo digitalmente.",
+    "detail": "Quando TRAVAR MIRA, você marca um alvo digitalmente, iluminando-o para os sistemas de mira de seus companheiros e expondo pontos fracos.<br>Para TRAVAR MIRA, você escolhe um personagem na linha de visão e ao alcance dos SENSORES. Ele sofre a condição TRAVADO EM MIRA. Qualquer personagem que faça um ataque contra alguém TRAVADO EM MIRA pode escolher receber +1 de PRECISÃO no ataque e então remover a condição TRAVADO EM MIRA depois que o ataque for resolvido. Isso é chamado de consumir TRAVADO EM MIRA.",
     "synergy_locations": [
       "lock_on"
     ],
     "confirm": [
-      "ESTABLISHING TARGET LOCK.",
-      "LOCK CONFIRMED. FIRING SOLUTIONS CALCULATED."
+      "ESTABELECENDO TRAVA DE ALVO.",
+      "TRAVA CONFIRMADA. SOLUÇÕES DE DISPARO CALCULADAS."
     ]
   },
   {
     "id": "act_invade",
-    "name": "Invade",
-    "activation": "Quick Tech",
-    "terse": "Mount a direct electronic attack against a target",
-    "detail": "When you INVADE, you mount a direct electronic attack against a target. To INVADE, make a tech attack against a character within SENSORS and line of sight. On a success, your target takes 2 heat and you choose one of the INVASION options available to you. FRAGMENT SIGNAL is available to all characters, and additional options are granted by certain systems and equipment with the INVADE tag.  You can also INVADE willing allied characters to create certain effects. If your target is willing and allied, you are automatically successful, it doesn’t count as an attack, and your target doesn’t take any heat."
+    "name": "Invadir",
+    "activation": "Programar Rápido",
+    "terse": "Execute um ataque eletrônico direto contra um alvo.",
+    "detail": "Quando INVADIR, você executa um ataque eletrônico direto contra um alvo. Para INVADIR, faça um ataque tecnológico contra um personagem na linha de visão e ao alcance dos SENSORES. Em um sucesso, seu alvo sofre 2 de calor e você escolhe uma das opções de INVASÃO disponíveis a você. FRAGMENTAR SINAL está disponível para todos os personagens, e opções adicionais são concedidas por certos sistemas e equipamentos com a tag INVADIR. Você também pode INVADIR personagens aliados voluntários para criar certos efeitos. Se o seu alvo for voluntário e aliado, você automaticamente é bem-sucedido, isso não conta como um ataque e o alvo não recebe nenhum calor."
   },
   {
     "id": "act_inv_fragment_signal",
-    "name": "Fragment Signal",
-    "activation": "Invade",
-    "terse": "IMPAIR and SLOW a character until the end of their next turn.",
-    "detail": "You feed false information, obscene messages, or phantom signals to your target’s computing core. They become IMPAIRED and SLOWED until the end of their next turn.",
+    "name": "Fragmentar Sinal",
+    "activation": "Invadir",
+    "terse": "Deixa um personagem IMPEDIDO e LENTO até o final do próximo turno dele.",
+    "detail": "Você transmite informações falsas, mensagens obscenas ou sinais fantasmas para o núcleo computacional do alvo. Ele fica IMPEDIDO e LENTO até o final do próximo turno dele.",
     "confirm": [
-      "SIGNAL FRAGMENTATION IN PROGRESS."
+      "FRAGMENTAÇÃO DE SINAL EM ANDAMENTO."
     ]
   },
   {
     "id": "act_hide",
-    "name": "Hide",
-    "activation": "Quick",
-    "terse": "Obscure the position of your mech, becoming HIDDEN and unable to be identified, precisely located, or be targeted directly by attacks or hostile actions",
-    "detail": "When you HIDE, you obscure the position of your mech in order to reposition, avoid incoming fire, repair, or ambush.<br>To HIDE, you must not be ENGAGED and you must either be outside of any enemies’ line of sight, obscured by sufficient cover, or invisible. If you HIDE while meeting one of these criteria, you gain the HIDDEN status.<br>Hard cover is sufficient to HIDE as long as it is large enough to totally conceal you, but soft cover is only sufficient if you are completely inside an area or zone that grants soft cover – many systems and talents that grant soft cover or plain old obscurement just don’t provide enough to hide behind!<br>If you are INVISIBLE, you can always HIDE, regardless of cover, unless you’re ENGAGED.<br>The exact location of HIDDEN targets cannot be identified and they cannot be targeted directly by attacks or hostile actions, but they can still be hit by attacks that affect an area. Although NPCs cannot perfectly locate a HIDDEN character, they might still know an approximate location. Thus, an NPC could flush an area with a flamethrower even if they don’t know exactly where a HIDDEN player is lurking.<br>Additionally, other characters ignore engagement with you while you are HIDDEN – it’s assumed you’re trying to stay stealthy.<br>You cease to be HIDDEN if you make an attack (melee, ranged, or tech) or if your mech takes a hostile action (such as forcing a target to make a save). Using BOOST or taking reactions with your mech also causes you to lose HIDDEN. Other actions can be taken as normal.<br>You also immediately lose HIDDEN if your cover disappears or is destroyed, or if you lose cover due to line of sight (e.g., if a mech jumps over a wall and can now draw unbroken line of sight to you). If you’re hiding while INVISIBLE, you lose HIDDEN when you cease to be INVISIBLE unless you are in cover.",
+    "name": "Esconder-se",
+    "activation": "Rápida",
+    "terse": "Obscureça a posição do seu mecha, tornando-se ESCONDIDO e incapaz de ser identificado, localizado com precisão ou ser alvo direto de ataques ou ações hostis.",
+    "detail": "Quando ESCONDER-SE, você obscurece a posição do seu mecha para se reposicionar, evitar sofrer tiros, reparar ou emboscar.<br>Para ESCONDER-SE, você não pode estar ENGAJADO e precisa estar fora da linha de visão de um inimigo, obscurecido por cobertura suficiente ou invisível. Se conseguir ESCONDER-SE enquanto atende a um desses critérios, você recebe o estado de ESCONDIDO.<br>Cobertura pesada é o suficiente para ESCONDER-SE enquanto ela for grande o suficiente para te ocultar, mas cobertura leve só é suficiente se você estiver completamente dentro de uma área ou zona que te garanta cobertura leve – muitos sistemas e talentos que fornecem cobertura leve ou o bom e velho obscurecimento não proveem o suficiente para se esconder atrás!<br>Se estiver INVISÍVEL, você sempre pode ESCONDER-SE, independente de cobertura, a menos que esteja ENGAJADO.<br>A localização exata de alvos ESCONDIDOS não pode ser identificada e eles não podem ser visados diretamente por ataques ou ações hostis, mas eles ainda podem ser atingidos por ataques que afetem uma área. Mesmo que os PNJs não possam localizar um personagem ESCONDIDO, eles ainda podem saber uma localização aproximada. Então, um PNJ pode descarregar um lança-chamas em uma área mesmo que não saiba exatamente onde o PJ ESCONDIDO está à espreita.<br>Adicionalmente, outros personagens ignoram engajamento com você enquanto você estiver ESCONDIDO — assume-se que você está tentando se manter furtivo.<br>Você para de ficar ESCONDIDO se fizer um ataque (corpo a corpo, à distância ou tecnológico) ou se o seu mecha fizer uma ação hostil (como forçar um alvo a fazer um salvamento). Usar IMPULSIONAR ou reações com seu mecha também faz com que você deixe de estar ESCONDIDO. Outras ações podem ser usadas normalmente.<br>Você também perde imediatamente o estado ESCONDIDO se a sua cobertura desaparecer ou for destruída, ou se você perder cobertura devido a linha de visão (por exemplo, se um mecha pular por cima de um muro e agora consegue traçar uma linha ininterrupta até você). Se estiver se escondendo enquanto está INVISÍVEL, você perde ESCONDIDO quando deixar de estar INVISÍVEL, a menos que esteja em uma cobertura.",
     "mech": true,
     "pilot": true,
     "synergy_locations": [
       "hide"
     ],
     "confirm": [
-      "SENSOR SIGNATURE OBSCURED. COMMS IN TIGHTBEAM ONLY. SIGHTLINES CLEAR."
+      "ASSINATURA DO SENSOR OBSCURECIDA. COMUNICAÇÕES APENAS EM FEIXE DIRETO. LINHAS DE VISÃO LIMPAS."
     ]
   },
   {
     "id": "act_search",
-    "name": "Search",
-    "activation": "Quick",
-    "terse": "Look for a hidden target.",
-    "detail": "When you SEARCH, you attempt to identify hidden characters. To SEARCH in a mech, choose a character within your SENSORS that you suspect is HIDDEN and make a contested SYSTEMS check against their AGILITY.<br>To SEARCH as a pilot on foot, make a contested skill check, adding bonuses from triggers as normal. This can be used to reveal characters within RANGE 5.<br>Once a HIDDEN character has been found using SEARCH, they immediately lose HIDDEN and can be located again by any character.",
+    "name": "Procurar",
+    "activation": "Rápida",
+    "terse": "Procure por um alvo escondido.",
+    "detail": "Quando PROCURAR, você tenta identificar personagens escondidos. Para PROCURAR em um mecha, escolha um personagem ao alcance dos SENSORES que você suspeite estar ESCONDIDO e faça um teste disputado de SISTEMAS contra a AGILIDADE dele.<br>Para PROCURAR quando estiver sem um mecha, faça um teste disputado de perícia, adicionando os bônus de seus gatilhos normalmente. Isso pode ser usado para revelar personagens dentro de ALCANCE 5.<br>Após um personagem ESCONDIDO ser encontrado usando PROCURAR, ele imediatamente deixa de estar ESCONDIDO e pode ser localizado normalmente por qualquer personagem.",
     "mech": true,
     "pilot": true,
     "synergy_locations": [
@@ -168,76 +168,76 @@
   },
   {
     "id": "act_activate_quick",
-    "name": "Quick Activation",
-    "activation": "Quick",
-    "terse": "Activate a system or piece of gear that uses a quick action.",
-    "detail": "When you ACTIVATE, you use a system or piece of gear that requires either a quick or full action. These systems have the QUICK ACTION or FULL ACTION tags. You can ACTIVATE any number of times a turn but can’t ACTIVATE the same system more than once unless you can do so as a free action.",
+    "name": "Ativar (Rápida)",
+    "activation": "Rápida",
+    "terse": "Ative um sistema ou equipamento que requer uma ação rápida.",
+    "detail": "Quando ATIVAR, você usa um sistema ou equipamento que requer uma ação rápida ou completa. Esses sistemas têm as tags de AÇÃO RÁPIDA ou AÇÃO COMPLETA. Você pode ATIVAR quantas vezes quiser em um turno, mas não pode ATIVAR o mesmo sistema mais de uma vez, a menos que também possa fazê-lo como uma ação livre.",
     "mech": true,
     "pilot": true
   },
   {
     "id": "act_eject",
-    "name": "Eject",
-    "activation": "Quick",
-    "terse": "Eject from your mech, flying 6 spaces in the direction of your choice.",
-    "detail": "You can also EJECT as a quick action, flying 6 spaces in the direction of your choice; however, this is a single-use system for emergency use only – it leaves your mech IMPAIRED. Your mech remains IMPAIRED and you cannot EJECT again until your next FULL REPAIR.",
+    "name": "Ejetar",
+    "activation": "Rápida",
+    "terse": "Ejete do seu mecha, voando 6 espaços na direção de sua escolha.",
+    "detail": "Você também pode EJETAR como uma ação rápida, voando 6 espaços em uma direção à sua escolha; entretanto, esse é um sistema de emergência de uso único - ele deixa seu mecha IMPEDIDO. Seu mecha permanece IMPEDIDO e você não pode EJETAR novamente até seu próximo REPARO COMPLETO.",
     "synergy_locations": [
       "eject"
     ],
     "confirm": [
-      "SAFETY PROTOCOLS DISABLED. MANUAL CONTROL MODE SUSPENDED. EXPLOSIVE BOLTS PRIMED.",
-      "GOOD LUCK, PILOT."
+      "PROTOCOLOS DE SEGURANÇA DESATIVADOS. MODO DE CONTROLE MANUAL SUSPENSO. PARAFUSOS EXPLOSIVOS ARMADOS.",
+      "BOA SORTE, PILOTO."
     ]
   },
   {
     "id": "act_prepare",
-    "name": "Prepare",
-    "activation": "Quick",
-    "terse": "Ready a quick action for a specified trigger. Until the start of your next turn, when it is triggered, you can take your prepared action as a reaction.Your preparation counts as taking the action, so it follows all usual restrictions on that action and on taking multiple actions.",
-    "detail": "When you PREPARE, you get ready to take an action at a specific time or when a specific condition is met (a more advantageous shot, for example).<br>As a quick action, you can PREPARE any other quick action and specify a trigger. Until the start of your next turn, when it is triggered, you can take this action as a reaction.<br>The trigger for your prepared action must be phrased as “When X, then Y,” where X is a reaction, action or move taken by a hostile or allied character and Y is your action. For example, “when an allied character moves adjacent to me, I want to throw a smoke grenade,” or “when a hostile character moves adjacent to me, I want to ram them”.<br>Your preparation counts as taking the action, so it follows all usual restrictions on that action and on taking multiple actions. You can’t, for example, SKIRMISH and then prepare to SKIRMISH again; you also can’t move and then PREPARE to SKIRMISH with an ORDNANCE weapon, which normally needs to be fired before moving or doing anything else on your turn. Additionally, after you PREPARE an action, you can’t move or take any other actions or reactions until the start of your next turn or until your action has been triggered, whichever comes first.<br>Although you can’t take reactions while holding a prepared action, you can take them normally after it has been triggered. You can also drop your prepared action, allowing you to take reactions as usual. If the trigger condition isn’t met, you lose your prepared action.<br>When you PREPARE, it is visible to casual observers (e.g., you clearly take aim or cycle up systems).",
+    "name": "Preparar",
+    "activation": "Rápida",
+    "terse": "Prepare uma ação rápida para um acionamento especificado. Até o início do seu próximo turno, quando o gatilho for acionado, você pode realizar sua ação preparada como uma reação. Sua preparação conta como se você estivesse realizando a ação, então ela segue todas as restrições usuais daquela ação e de realizar múltiplas ações.",
+    "detail": "Quando PREPARAR, você se apronta para usar uma ação em um momento específico ou quando uma condição específica é atingida (um tiro mais vantajoso, por exemplo).<br>Como uma ação rápida, você pode PREPARAR qualquer outra ação rápida e especificar um acionamento. Até o início do seu próximo turno, quando houver o acionamento especificado, você pode usar a ação rápida preparada como uma reação.<br>O acionamento para sua ação preparada deve ser construído da seguinte forma: 'Quando X, então Y', onde X é a reação, ação ou movimento usado by um personagem hostil ou aliado e Y é sua ação rápida preparada. Por exemplo, 'quando um personagem aliado ficar adjacente a mim, eu quero jogar uma granada de fumaça' ou 'quando um personagem hostil ficar adjacente a mim, eu quero empurrar ele'.<br>Sua preparação conta como usar uma ação, então ela segue as restrições normais dessa ação e em usar múltiplas ações. Você não pode, por exemplo, ALVEJAR e então PREPARAR para ALVEJAR novamente; você também não pode se mover e então PREPARAR para ALVEJAR com uma arma de ARTILHARIA, que normalmente necessita ser disparada antes de se mover ou fazer qualquer outra coisa em seu turno. Adicionalmente, depois que PREPARAR uma ação, você não pode se mover ou usar quaisquer outras ações ou reações até o início do seu próximo turno ou até que sua ação preparada tenha sido acionada (o que ocorrer primeiro).<br>Mesmo que você não possa usar reações enquanto mantém uma ação preparada, você pode usá-las normalmente depois de a ação preparada ser acionada. Você também pode desistir de sua ação preparada, permitindo que use reações normalmente. Se a condição de acionamento não acontecer, você perde sua ação preparada.<br>Quando você PREPARAR, isso é visível e óbvio para observadores (por exemplo, você claramente mira ou prepara sistemas).",
     "mech": true,
     "pilot": true,
     "synergy_locations": [
       "prepare"
     ],
     "confirm": [
-      "COMMAND QUEUED, STANDING BY."
+      "COMANDO NA FILA, AGUARDANDO."
     ]
   },
   {
     "id": "act_self_destruct",
-    "name": "Self Destruct",
-    "activation": "Quick",
-    "terse": "As a last ditch measure, set your reactor to go critical and explode.",
-    "detail": "When you SELF DESTRUCT, you overload your mech’s reactor in a final, catastrophic play if there’s no other option for escape or you deem your sacrifice necessary.<br>You can SELF DESTRUCT as a quick action, initiating a reactor meltdown. At the end of your next turn, or at the end of one of your turns within the following two rounds (your choice), your mech explodes as though it suffered a reactor meltdown. The explosion annihilates your mech, killing anyone inside and causing a BURST 2 explosion that deals 4d6 explosive damage. Characters caught in the explosion that succeed on an AGILITY save take half of this damage.",
+    "name": "Autodestruir",
+    "activation": "Rápida",
+    "terse": "Como uma última cartada, configure o reator do seu mecha para entrar em estado crítico e explodir.",
+    "detail": "Quando AUTODESTRUIR, você sobrecarrega o reator do seu mecha em uma cartada final catastrófica quando não houver outra opção de escapar ou você julgar seu sacrifício como necessário.<br>Você pode se AUTODESTRUIR como uma ação rápida, iniciando uma fusão do reator. No final do seu próximo turno, ou no final de um de seus turnos nas próximas duas rodadas (você escolhe), seu mecha explode como se tivesse sofrido uma fusão do reator. A detonação aniquila seu mecha, matando qualquer um dentro dela, provocando uma explosão de EMANAÇÃO 2 que causa 4d6 de dano explosivo. Personagens pegos na emanação que forem bem-sucedidos em um salvamento de AGILIDADE sofrem metade do dano.",
     "synergy_locations": [
       "self_destruct"
     ]
   },
   {
     "id": "act_shut_down",
-    "name": "Shut Down",
-    "activation": "Quick",
-    "terse": "Shut down your mech as a desperate measure, to end system attacks, regain control of AI, and cool your mech. The mech is STUNNED until rebooted via the BOOT UP action.",
-    "detail": "When you SHUT DOWN, your mech powers completely off and enters a rest state. It’s always risky to do in the field, but it’s sometimes necessary to prevent a catastrophic systems overload or an NHP cascading.<br>You can SHUT DOWN your mech as a quick action. Your mech takes the SHUT DOWN status, with these effects:<br>• all heat is cleared, as is EXPOSED;<br>• any cascading NHPs return to a normal state;<br>• any statuses or conditions affecting the mech caused by tech actions, such as LOCK ON, immediately end;<br>• the mech gains IMMUNITY to all tech actions and attacks, including any from allied characters;<br>• the mech is STUNNED indefinitely. Nothing can prevent this condition, and it remains until the mech ceases to be SHUT DOWN.<br>The only way to remove the SHUT DOWN status is to BOOT UP the mech.",
+    "name": "Desligar",
+    "activation": "Rápida",
+    "terse": "Desligue seu mecha como uma medida desesperada para encerrar ataques de sistema, recuperar o controle da IA e resfriá-lo. O mecha fica ATORDOADO até ser reiniciado com a ação LIGAR.",
+    "detail": "Quando DESLIGAR, seu mecha desliga completamente e entra em um estado de descanso. É sempre um risco fazer isso em campo, mas às vezes é necessário para impedir uma sobrecarga catastrófica de sistemas ou um cascateamento de PNH.<br>Você pode DESLIGAR seu mecha como uma ação rápida. Seu mecha sofre a condição DESLIGADO, com estes efeitos:<br>• todo calor é removido, assim como EXPOSTO;<br>• quaisquer PNHs em cascata retornam a um estado normal;<br>• quaisquer estados ou condições que estiverem afetando seu mecha e forem causados por ações de programar, como TRAVADO EM MIRA, se encerram imediatamente;<br>• o mecha adquire IMUNIDADE a todas as ações de programar e ataques tecnológicos, incluindo de quaisquer personagens aliados;<br>• o mecha fica ATORDOADO indefinidamente. Nada pode impedir essa condição, e ela permanece até que o mecha deixe de estar DESLIGADO.<br>A única forma de remover o estado DESLIGADO é LIGAR o mecha.",
     "synergy_locations": [
       "shut_down"
     ],
     "confirm": [
-      "ALERT: EMERGENCY SHUTDOWN",
-      "STOPPING GMS/VCTRL.MANUAL",
-      "KILLING ALL REMAINING PROCESSES",
-      "confirmGING RESOLVER STATE",
+      "ALERTA: DESLIGAMENTO DE EMERGÊNCIA",
+      "PARANDO GMS/VCTRL.MANUAL",
+      "FINALIZANDO TODOS OS PROCESSOS RESTANTES",
+      "CONFIRMANDO ESTADO DO RESOLVER",
       ">://cc.main.term",
       ">:// _"
     ]
   },
   {
     "id": "act_reload",
-    "name": "Reload",
-    "activation": "Quick",
-    "terse": "Reload one weapon as a pilot.",
-    "detail": "When you RELOAD, you reload one Pilot Weapon with the LOADING tag, making it usable again.",
+    "name": "Recarregar",
+    "activation": "Rápida",
+    "terse": "Recarregue uma arma como piloto.",
+    "detail": "Quando você RECARREGAR, você recarrega uma Arma de Piloto que tenha a tag RECARGA, tornando-a utilizável novamente.",
     "pilot": true,
     "synergy_locations": [
       "reload"
@@ -245,63 +245,63 @@
   },
   {
     "id": "act_barrage",
-    "name": "Barrage",
-    "activation": "Full",
-    "terse": "Attack with two weapons, or attack with a single superheavy weapon.",
-    "detail": "When you BARRAGE, you attack with two weapons, or with one SUPERHEAVY weapon.<br>To BARRAGE, choose your weapons and either one target or different targets – within range – then make an attack with each weapon.<br>• In addition to your primary attacks, you may also attack with an AUXILIARY weapon on each mount that was fired, so long as the AUXILIARY weapon hasn’t yet been fired this action. These AUXILIARY weapons don’t deal bonus damage.<br>• SUPERHEAVY weapons can only be fired as part of a BARRAGE.",
+    "name": "Barragem",
+    "activation": "Completa",
+    "terse": "Ataque com duas armas, ou com uma única arma SUPERPESADA.",
+    "detail": "Quando usar BARRAGEM, você ataca com duas armas ou uma arma SUPERPESADA.<br>Para usar BARRAGEM, escolha suas armas e um ou dois alvos diferentes que estejam dentro do alcance — para fazer um ataque com cada arma.<br>• Além dos seus ataques primários, você também pode atacar com uma arma AUXILIAR de cada um dos seus encaixes ocupados, desde que a arma AUXILIAR ainda não tenha sido disparada nessa ação. Essas armas AUXILIARES não causam dano bônus.<br>• Armas SUPERPESADAS só podem ser disparadas usando BARRAGEM.",
     "synergy_locations": [
       "barrage"
     ]
   },
   {
     "id": "act_full_tech",
-    "name": "Full Tech",
-    "activation": "Full",
-    "terse": "Choose and perform two Quick Tech options, or perform a full tech action. If you choose two Quick Tech options, you can choose the same option multiple times.",
-    "detail": "When you use FULL TECH, you perform multiple tech actions or a single, more complex action.<br>To use FULL TECH, choose two QUICK TECH options or a single system or tech option that requires FULL TECH to activate. If you choose two QUICK TECH options, you can choose the same option multiple times.",
+    "name": "Programar Completo",
+    "activation": "Completa",
+    "terse": "Escolha e realize duas opções de PROGRAMAR RÁPIDO, ou realize uma ação tecnológica completa. Se escolher duas opções de PROGRAMAR RÁPIDO, você pode escolher a mesma opção múltiplas vezes.",
+    "detail": "Quando usar PROGRAMAR COMPLETO, você realiza múltiplas ações de programar ou uma ação única, mais complexa.<br>Para PROGRAMAR COMPLETO, escolha duas opções de PROGRAMAR RÁPIDO ou uma única opção que requer PROGRAMAR COMPLETO para ativar. Se escolher duas opções de PROGRAMAR RÁPIDO, você pode escolher a mesma opção múltiplas vezes.",
     "synergy_locations": [
       "full_tech"
     ]
   },
   {
     "id": "act_stabilize",
-    "name": "Stabilize",
-    "activation": "Full",
-    "terse": "Heal and cool down your mech, reload, or attempt to end conditions affecting it.",
-    "detail": "When you STABILIZE, you enact emergency protocols to purge your mech’s systems of excess heat, repair your chassis where you can, or eliminate hostile code.<br>To STABILIZE, choose one of the following:<br>• Cool your mech, clearing all heat and EXPOSED.<br>• Mark 1 REPAIR to restore all HP.<br>Additionally, choose one of the following:<br>• Reload all LOADING weapons.<br>• Clear any burn currently affecting your mech.<br>• Clear a condition that wasn’t caused by one of your own systems, talents, etc.<br>• Clear an adjacent allied character’s condition that wasn’t caused by one of their own systems, talents, etc.",
+    "name": "Estabilizar",
+    "activation": "Completa",
+    "terse": "Cure e resfrie seu mecha, recarregue ou tente encerrar condições que o afetam.",
+    "detail": "Quando ESTABILIZAR, você ativa os protocolos de emergência para remover calor em excesso dos sistemas de seu mecha, reparar seu chassi onde for possível ou eliminar um código hostil.<br>Para ESTABILIZAR, escolha um dos seguintes:<br>• Esfrie seu mecha, removendo todo calor e EXPOSTO.<br>• Marque 1 de REPARO para restaurar todos os PV.<br>Adicionalmente, escolha um dos seguintes:<br>• Recarregue todas as armas com RECARGA.<br>• Remova qualquer queimadura que atualmente está afetando seu mecha.<br>• Remova uma condição que não foi causada por um dos seus próprios sistemas, talentos etc.<br>• Remova uma condição de um aliado adjacente que não foi causada por um de seus próprios sistemas, talentos etc.",
     "synergy_locations": [
       "stabilize"
     ]
   },
   {
     "id": "act_disengage",
-    "name": "Disengage",
-    "activation": "Full",
-    "terse": "Disengage safely from a dangerous situation. Until the end of your current turn, you ignore engagement and your movement does not provoke reactions.",
-    "detail": "When you DISENGAGE, you attempt to extricate yourself safely from a dangerous situation, make a steady and measured retreat, or rely on your mech’s agility to slip in and out of threat ranges faster than an enemy can strike.<br>Until the end of your current turn, you ignore engagement and your movement does not provoke reactions.",
+    "name": "Desengajar",
+    "activation": "Completa",
+    "terse": "Desengaje com segurança de uma situação perigosa. Até o final do seu turno atual, você ignora engajamentos e seu movimento não provoca reações.",
+    "detail": "Quando DESENGAJAR, você tenta sair com segurança de uma situação perigosa, fazer uma retirada firme e calculada ou confiar na agilidade do seu mecha para sair do alcance de ameaça mais rápido que um inimigo possa atacar.<br>Até o final do seu turno atual, você ignora engajamentos e seu movimento não provoca reações.",
     "synergy_locations": [
       "disengage"
     ],
     "confirm": [
-      "DISENGAGE SUCCESSFUL. NEW EXTRICATION VECTORS AVAILABLE."
+      "DESENGANJAMENTO BEM-SUCEDIDO. NOVOS VETORES DE EXTRAÇÃO DISPONÍVEIS."
     ]
   },
   {
     "id": "act_improvised_attack",
-    "name": "Improvised Attack",
-    "activation": "Full",
-    "terse": "Attack with a fist, rifle butt, or improvised weapon in melee.",
-    "detail": "When you make an IMPROVISED ATTACK, you attack with a rifle butt, fist, or another improvised melee weapon. You can use anything from the butt of a weapon to a slab of concrete or a length of hull plating – the flavor of the attack is up to you!<br>To make an IMPROVISED ATTACK, make a melee attack against an adjacent target. On a success, they take 1d6 kinetic damage.",
+    "name": "Improvisar Ataque",
+    "activation": "Completa",
+    "terse": "Ataque com um punho, coronha de fuzil ou arma improvisada em combate corpo a corpo.",
+    "detail": "Quando IMPROVISAR ATAQUE, você ataca com a coronha de um fuzil, punho ou outra arma corpo a corpo improvisada. Você pode usar qualquer coisa desde a coronha de uma arma a uma laje de concreto ou um pedaço de placa de casco – a descrição do ataque cabe a você!<br>Para IMPROVISAR ATAQUE, faça um ataque corpo a corpo contra um alvo adjacente. Se for bem-sucedido, ele sofre 1d6 de dano cinético.",
     "synergy_locations": [
       "improvised_attack"
     ]
   },
   {
     "id": "act_activate_full",
-    "name": "Full Activation",
-    "activation": "Full",
-    "terse": "Activate a system or piece of gear that uses a full action.",
-    "detail": "When you ACTIVATE, you use a system or piece of gear that requires either a quick or full action. These systems have the QUICK ACTION or FULL ACTION tags. You can ACTIVATE any number of times a turn but can’t ACTIVATE the same system more than once unless you can do so as a free action.",
+    "name": "Ativar (Completa)",
+    "activation": "Completa",
+    "terse": "Ative um sistema ou equipamento que requer uma ação completa.",
+    "detail": "Quando ATIVAR, você usa um sistema ou equipamento que requer uma ação rápida ou completa. Esses sistemas têm as tags de AÇÃO RÁPIDA ou AÇÃO COMPLETA. Você pode ATIVAR quantas vezes quiser em um turno, mas não pode ATIVAR o mesmo sistema mais de uma vez, a menos que também possa fazê-lo como uma ação livre.",
     "mech": true,
     "pilot": true,
     "synergy_locations": [
@@ -310,48 +310,48 @@
   },
   {
     "id": "act_boot_up",
-    "name": "Boot Up",
-    "activation": "Full",
-    "terse": "Fire up your mech from Shut Down.",
-    "detail": "You can BOOT UP a mech that you are piloting as a full action, clearing SHUT DOWN and restoring your mech to a powered state.",
+    "name": "Ligar",
+    "activation": "Completa",
+    "terse": "Ligue seu mecha a partir do estado DESLIGADO.",
+    "detail": "Com uma ação completa, pode LIGAR um mecha que esteja pilotando, removendo DESLIGADO e restaurando seu mecha a um estado energizado para funcionar.",
     "synergy_locations": [
       "boot_up"
     ],
     "confirm": [
-      "COMPANION/CONCIERGE UNIT INITIALIZING",
-      "GMS COMP/CON Unit Mk XI Rev 11.4.1c",
-      "5016.8.22 General Massive Systems // Please Operate Responsibly",
-      "RESTORING PROCESSES AT ret.n@142::ACCORD-6",
-      "INTERFACE ONLINE. REBOOT SUCCESSFUL."
+      "UNIDADE COMPANHEIRA/CONCIERGE INICIALIZANDO",
+      "Unidade COMP/CON GMS Mk XI Rev 11.4.1c",
+      "5016.8.22 Sistemas Massivos Gerais // Por Favor, Opere com Responsabilidade",
+      "RESTAURANDO PROCESSOS EM ret.n@142::ACCORD-6",
+      "INTERFACE ONLINE. REINICIALIZAÇÃO BEM-SUCEDIDA."
     ]
   },
   {
     "id": "act_mount",
-    "name": "Mount",
-    "activation": "Full",
-    "terse": "Get in to your mech.",
+    "name": "Montar",
+    "activation": "Completa",
+    "terse": "Suba no seu mecha.",
     "pilot": true,
-    "detail": "When you MOUNT, you climb onto a mech. Mounting is the preferred term among most pilots. You don’t “get in” or “climb aboard” – you mount. You’re the cavalry, after all.<br>You can MOUNT as a full action. You must be adjacent your mech to MOUNT. <br>Additionally, you can also MOUNT willing allied mechs or vehicles. When you do so, move into the same space and then move with them."
+    "detail": "Quando MONTAR, você sobe em um mecha. Montar é o termo preferido pela maioria dos pilotos. Você não 'entra' ou 'sobe a bordo' - você monta. Afinal, você é a cavalaria.<br>Você pode MONTAR como uma ação completa. Você precisa estar adjacente a seu mecha para MONTAR.<br>Adicionalmente, você também pode MONTAR em mechas ou veículos aliados voluntários. Quando fizer isso, entre no mesmo espaço e então mova-se com eles."
   },
   {
     "id": "act_dismount",
-    "name": "Dismount",
-    "activation": "Full",
-    "terse": "Get out of your mech.",
-    "detail": "When you DISMOUNT, you climb off of a mech. Dismounting is the preferred term among most pilots.<br>You can DISMOUNT as a full action. When you DISMOUNT, you are placed in an adjacent space – if there are no free spaces, you cannot DISMOUNT.<br>Additionally, you can also DISMOUNT willing allied mechs or vehicles you have MOUNTED.",
+    "name": "Desmontar",
+    "activation": "Completa",
+    "terse": "Saia do seu mecha.",
+    "detail": "Quando DESMONTAR, você desce de um mecha. Desmontar é o termo preferido pela maioria dos pilotos.<br>Você pode DESMONTAR como uma ação completa. Quando DESMONTAR, você é colocado em um espaço adjacente – se não houver espaços livres, você não pode DESMONTAR.<br>Adicionalmente, você também pode DESMONTAR de mechas ou veículos aliados voluntários nos quais você MONTOU.",
     "synergy_locations": [
       "dismount"
     ],
     "confirm": [
-      "LOCKS DISENGAGED. MANUAL CONTROL MODE SUSPENDED."
+      "TRAVAS DESENGATADAS. MODO DE CONTROLE MANUAL SUSPENSO."
     ]
   },
   {
     "id": "act_skill_check",
-    "name": "Skill Check",
-    "activation": "Full",
-    "terse": "Perform an activity with a clear goal that would take a skill check.",
-    "detail": "When you make a SKILL CHECK, you undertake an activity that isn’t covered by other actions but has a clear goal and is sufficiently complex to require a roll. The parameters and outcomes of SKILL CHECKS are up to the GM, but they must be involved enough to require a full action. If you want to do something that can be done quickly, no action is required.<br>Examples of SKILL CHECKS:<br>• Bruja, on foot, wants to open a locked door. The GM asks her to make a SKILL CHECK and decides that Bruja can get a bonus from her ‘Hack or Fix’ trigger.<br>• Pan wants to jump a crevasse in his mech that’s wider than he can normally manage. The GM decides to allow him to try it with AGILITY.<br>• Zaid wants to lift a heavy boulder with his mech, to clear a passage. The GM decides this is probably a full action and requires a SKILL CHECK with HULL.",
+    "name": "Teste de Perícia",
+    "activation": "Completa",
+    "terse": "Realize uma atividade com um objetivo claro que exigiria um teste de perícia.",
+    "detail": "Quando fizer um TESTE DE PERÍCIA, você realiza uma atividade que não é coberta por nenhuma outra ação, mas possui um objetivo claro e é complexo o suficiente para exigir uma rolagem. Os parâmetros e resultados dos TESTES DE PERÍCIA dependem do MJ, but eles precisam ser envolventes o suficiente para requerer uma ação completa. Se você quiser fazer algo que pode ser feito rapidamente, nenhuma ação é necessária.<br>Exemplos de TESTES DE PERÍCIA:<br>• Bruja, a pé, quer abrir uma porta trancada. O MJ pede para ela fazer um TESTE DE PERÍCIA e decide que Bruja pode usar o bônus de seu gatilho 'Hackear ou Consertar'.<br>• Pan, em seu mecha, quer pular um abismo que é mais largo do que ele normalmente pode pular. O MJ decide que ele pode tentar com AGILIDADE.<br>• Zaid quer levantar uma rocha pesada com seu mecha para liberar uma passagem. O MJ decide que isso é provavelmente uma ação que requer um TESTE DE PERÍCIA com CASCO.",
     "mech": true,
     "pilot": true,
     "synergy_locations": [
@@ -360,105 +360,105 @@
   },
   {
     "id": "act_fight",
-    "name": "Fight",
-    "activation": "Full",
-    "terse": "Attack with one weapon as a pilot.",
-    "detail": "When you FIGHT, you attack (melee or ranged) with one weapon.<br>To FIGHT, choose a weapon and attack a target within RANGE or THREAT and line of sight as a full action. Ranged attacks are affected by cover and receive +1 difficulty if you’re ENGAGED.",
+    "name": "Lutar",
+    "activation": "Completa",
+    "terse": "Ataque com uma arma como piloto.",
+    "detail": "Quando LUTAR, você ataca (corpo a corpo ou à distância) com uma arma.<br>Para LUTAR, escolha uma arma e ataque um alvo na linha de visão e dentro do ALCANCE ou AMEAÇA como uma ação completa. Ataques à distância são afetados por cobertura e sofrem +1 de DIFICULDADE se você estiver ENGAJADO.",
     "pilot": true
   },
   {
     "id": "act_jockey",
-    "name": "Jockey",
-    "activation": "Full",
-    "terse": "Attempt to attack a mech on foot as a pilot.",
-    "detail": "When you JOCKEY, you aggressively attack an enemy mech while on foot. It cannot be emphasized enough how foolhardy and dangerous this is.<br>To JOCKEY, you must be adjacent to a mech. As a full action, make a contested skill check against the mech, using GRIT (or a relevant trigger, at the GM’s discretion). The mech contests with HULL. On a success, you manage to climb onto the mech, sharing its space and moving with it. The mech can attempt to shake you off by succeeding on another contested skill check as a full action; alternatively, you can jump off as part of your movement on your turn.<br>When you successfully JOCKEY, choose one of the following options:<br>• DISTRACT: The mech is IMPAIRED and SLOWED until the end of its next turn.<br>• SHRED: Deal 2 heat to the mech by ripping at wiring, paneling, and so on.<br>• DAMAGE: Deal 4 kinetic damage to the mech by attacking joints, hatches, and so on.<br>On each of your subsequent turns, you can continue to choose from the options above as full actions, as long as you don't stop jockeying (or get thrown off).",
+    "name": "Atracar",
+    "activation": "Completa",
+    "terse": "Tente atacar um mecha a pé como piloto.",
+    "detail": "Quando fizer a ação ATRACAR, você ataca agressivamente um mecha inimigo enquanto está a pé. Não se pode enfatizar o suficiente o quão insensato e perigoso isso é.<br>Para usar ATRACAR, você precisa estar adjacente a um mecha. Como uma ação completa, faça um teste de perícia disputado contra o mecha, usando BRIO (ou um gatilho relevante, a critério do MJ). O mecha se opõe usando CASCO. Sendo bem-sucedido, você consegue escalar o mecha, compartilhando seu espaço e se movendo com ele. O mecha pode tentar se livrar de você sendo bem-sucedido em outro teste de perícia disputado como uma ação completa; alternativamente, você pode pular do mecha como parte de seu movimento em seu turno.<br>Quando usar ATRACAR com sucesso, escolha uma das opções a seguir:<br>• DISTRAÇÃO: O mecha fica IMPEDIDO e LENTO até o final do próximo turno dele.<br>• PANE: Causa 2 de calor ao mecha ao rasgar fios, painéis e estruturas semelhantes.<br>• DANO: Causa 4 de dano cinético ao mecha ao atacar juntas, escotilhas e partes ou peças similares.<br>Em cada um de seus turnos subsequentes, você pode continuar a escolher entre as opções acima como uma ação completa, desde que não deixe de estar atracado com o mecha (ou seja arremessado/removido dele).",
     "pilot": true
   },
   {
     "id": "act_brace",
-    "name": "Brace",
-    "activation": "Reaction",
-    "terse": "Brace your mech for impact, reducing damage at the cost of your next turn’s actions.",
-    "detail": "When you BRACE, you ready your mech against incoming fire.<br>Brace<br>Reaction, 1/round<br>Trigger: You are hit by an attack and damage has been rolled.<br>Effect: You count as having RESISTANCE to all damage, burn, and heat from the triggering attack, and until the end of your next turn, all other attacks against you are made at +1 difficulty.<br>Due to the stress of bracing, you cannot take reactions until the end of your next turn and on that turn, you can only take one quick action – you cannot OVERCHARGE, move normally, take full actions, or take free actions."
+    "name": "Suportar",
+    "activation": "Reação",
+    "terse": "Prepare seu mecha para o impacto, reduzindo o dano ao custo das ações do seu próximo turno.",
+    "detail": "Quando SUPORTAR, você prepara seu mecha contra fogo inimigo.<br>Suportar<br>Reação, 1/rodada<br>Acionamento: Você é atingido por um ataque e o dano foi rolado.<br>Efeito: Você conta como tendo RESISTÊNCIA a todo dano, queimadura e calor do ataque acionador e, até o final do seu próximo turno, todos os outros ataques feitos contra você são feitos com +1 de DIFICULDADE.<br>Devido ao estresse de SUPORTAR, você não pode usar reações até o final do seu próximo turno e, nesse turno, você só pode usar uma ação rápida – você não pode SOBRECARREGAR, mover-se normalmente, usar ações completas ou ações livres."
   },
   {
     "id": "act_overwatch",
-    "name": "Overwatch",
-    "activation": "Reaction",
-    "terse": "Attack a close-by target attempting to move.",
-    "detail": "When you OVERWATCH, you control and defend the space around your mech from enemy incursion through pilot skill, reflexes, or finely tuned subsystems.<br>Unless specified otherwise, all weapons default to 1 THREAT.<br>Overwatch<br>Reaction, 1/round<br>Trigger: A hostile character starts any movement (including BOOST and other actions) inside one of your weapons’ THREAT.<br>Effect: Trigger OVERWATCH, immediately using that weapon to SKIRMISH against that character as a reaction, before they move.",
+    "name": "Retaliar",
+    "activation": "Reação",
+    "terse": "Ataque um alvo próximo que esteja tentando se mover.",
+    "detail": "Quando RETALIAR, você controla e defende o espaço em volta de seu mecha contra incursões inimigas usando suas habilidades de piloto, reflexos ou subsistemas finamente ajustados.<br>Exceto se especificado o contrário, todas as armas possuem 1 de AMEAÇA.<br>Retaliar<br>Reação, 1/rodada<br>Acionamento: Um personagem hostil começa qualquer movimento (incluindo IMPULSIONAR e outras ações) dentro da AMEAÇA de uma das suas armas.<br>Efeito: Você imediatamente usa uma arma que acionou RETALIAR para ALVEJAR o personagem hostil como uma reação, antes dele se mover.",
     "mech": true,
     "pilot": true
   },
   {
     "id": "act_free_action",
-    "name": "Free Action",
-    "activation": "Free",
-    "terse": "Characters may perform any number of Free Actions on their turn.",
-    "detail": "Free actions are often granted by systems, talents, gear, or OVERCHARGE. Characters may perform any number of free actions on their turn, but only on their turn, and only those granted to them. Free actions can always be used to make duplicate actions.<br>The most common type of free action is a PROTOCOL, which is granted by gear or systems and can be activated or deactivated only at the start of a turn. Each Protocol can only be taken once per turn.",
+    "name": "Ação Livre",
+    "activation": "Livre",
+    "terse": "Personagens podem realizar qualquer número de Ações Livres em seu turno.",
+    "detail": "Ações livres geralmente são concedidas por sistemas, talentos, equipamento ou SOBRECARREGAR. Os personagens podem realizar qualquer quantidade de ações livres em seu turno, mas apenas em seu turno, e apenas aquelas concedidas a eles. Ações livres podem sempre ser usadas para fazer ações repetidas.<br>O tipo mais comum de ação livre é um PROTOCOLO, que é concedido por equipamentos e sistemas e podem ser ativadas ou desativadas apenas no início de um turno. Cada Protocolo só pode ser usado uma vez por turno.",
     "hide_active": true
   },
   {
     "id": "act_buy_some_time",
-    "name": "Buy Some Time",
-    "activation": "Downtime",
-    "terse": "Try and stave off a reckoning or extend your window of opportunity.",
-    "detail": "When you BUY SOME TIME, you try to stave off a reckoning, extend a window of opportunity, or merely buy some time and breathing room for you and your group. You might be trying to dodge some heat, survive stranded in the wilderness, or cause a distraction so another plan can reach its climax. You can use that distraction or bought time as RESERVES for the next mission.<br>Describe your plan and roll:<br>On 9 or less, you can only buy a little time, and only if drastic measures are taken right now. Otherwise, whatever you’re trying to stave off catches up to you.<br>On 10–19, you buy enough time, but the situation becomes precarious or desperate. Next time you get this result for the same situation, treat it as 9 or less.<br>On 20+, you buy as much time as you need, until the next downtime session. Next time you get this result for the same situation, treat it as 10–19."
+    "name": "Ganhar Algum Tempo",
+    "activation": "Recesso",
+    "terse": "Tente adiar um ajuste de contas ou estender sua janela de oportunidade.",
+    "detail": "Quando GANHAR ALGUM TEMPO, você tenta adiar um ajuste de contas, estender uma janela de oportunidade ou simplesmente ganhar algum tempo e espaço para você e seu grupo respirarem. Você pode estar tentando evitar um pouco de calor, sobreviver abandonado nos ermos ou causar uma distração para que outro plano possa atingir seu clímax. Você pode usar essa distração ou tempo adquirido como RESERVAS para a próxima missão.<br>Descreva seu plano e role:<br>Com 9 ou menos, você só pode ganhar um pouco de tempo, e somente se medidas drásticas forem tomadas agora. Caso contrário, tudo o que você está tentando evitar o alcançará.<br>Com 10–19, você ganha tempo suficiente, mas a situação se torna precária ou desesperadora. Da próxima vez que você obtiver este resultado para a mesma situação, trate-o como 9 ou menos.<br>Com 20 ou mais, você ganha o tempo que precisar, até a próxima sessão de recesso. Da próxima vez que você obtiver este resultado para a mesma situação, trate-o como 10–19."
   },
   {
     "id": "act_gather_information",
-    "name": "Gather Information",
-    "activation": "Downtime",
-    "terse": "Investigate, do research, or keep an eye on something.",
-    "detail": "When you GATHER INFORMATION, you poke your nose around, perhaps where it doesn’t belong, and investigate something – conducting research, following up on a mystery, tracking a target, or keeping an eye on something. You might head to a library or go undercover to learn what you can. Whatever it involves, you’re trying to GATHER INFORMATION on a subject of your choice. You can use information gained as RESERVES.<br>Name your subject and method, and roll:<br>On 9 or less, choose one:<br>• You get what you’re looking for, but it gets you into trouble straight away.<br>• You get out now and avoid trouble.<br>On 10–19, you find what you’re looking for, but choose one:<br>• You leave clear evidence of your rummaging.<br>• You have to dispatch someone or implicate someone innocent to avoid attention.<br>On 20+, you get what you’re looking for with no complications."
+    "name": "Coletar Informação",
+    "activation": "Recesso",
+    "terse": "Investigue, faça pesquisas ou vigie algo.",
+    "detail": "Quando COLETAR INFORMAÇÃO, você enfia o nariz, talvez onde não deveria, e investiga algo fazendo pesquisas, acompanhando um mistério, rastreando um alvo ou vigiando algo. Você pode ir a uma biblioteca ou se disfarçar para aprender o que puder. Seja o que for, você está tentando COLETAR INFORMAÇÃO sobre um assunto à sua escolha. Você pode usar as informações obtidas como RESERVAS.<br>Declare o assunto e o seu método e role:<br>Com 9 ou menos, escolha um:<br>• Você consegue o que procura, mas logo se mete em problemas.<br>• Você desiste agora e evita problemas.<br>Com 10–19, você encontra o que procura, mas escolha um:<br>• Você deixa evidências claras de sua busca.<br>• Você tem que despachar alguém ou prejudicar alguém inocente para evitar atenção.<br>Com 20 ou mais, você consegue o que procura sem complicações."
   },
   {
     "id": "act_get_a_damn_drink",
-    "name": "Get a Damn Drink",
-    "activation": "Downtime",
-    "terse": "Blow off some steam and generally get into trouble.",
-    "detail": "When you GET A DAMN DRINK, you blow off some steam, carouse, and generally get into trouble. You might be trying to make connections, collect gossip, forge a reputation, or even just to forget what happened on the last mission. There’s usually trouble.<br>State your intention and roll:<br>On 9 or less, decide whether you had good time or not; either way, you wake up in a gutter somewhere with only one remaining:<br>• Your dignity.<br>• All of your possessions.<br>• Your memory.<br>On 10–19, gain one as RESERVES and lose one:<br>• A good reputation.<br>• A friend or connection.<br>• A useful item or piece of information.<br>• A convenient opportunity.<br>On 20+, gain two from the 10–19 list as RESERVES and don’t lose anything.<br>You can only make this action where there’s actually a drink to get (e.g., in a town, station, city, or some other populated area), or some other kind of entertainment."
+    "name": "Pegar uma Maldita Bebida",
+    "activation": "Recesso",
+    "terse": "Desabafe e geralmente se meta em problemas.",
+    "detail": "Quando PEGAR UMA MALDITA BEBIDA, você desabafa, farreia e geralmente se mete em problemas. Você pode estar tentando fazer conexões, coletar fofocas, forjar uma reputação ou até mesmo esquecer o que aconteceu na última missão. Geralmente há problemas.<br>Declare sua intenção e role:<br>Com 9 ou menos, decida se você se divertiu ou não; de qualquer forma, você acorda em uma sarjeta em algum lugar com apenas um dentre os seguintes:<br>• Sua dignidade.<br>• Todos os seus pertences.<br>• Sua memória.<br>Com 10–19, ganhe um como RESERVAS e perca um:<br>• Uma boa reputação.<br>• Um amigo ou contato.<br>• Um item ou informação útil.<br>• Uma oportunidade conveniente.<br>Com 20 ou mais, ganhe dois da lista 10-19 como RESERVAS e não perca nada.<br>Você só pode fazer esta ação onde realmente há uma bebida para conseguir (por exemplo, em uma cidade, estação, assentamento ou alguma outra área populosa) ou algum outro tipo de entretenimento."
   },
   {
     "id": "act_get_connected",
-    "name": "Get Connected",
-    "activation": "Downtime",
-    "terse": "Make connections, ask for help, or drum up support.",
-    "detail": "When you GET CONNECTED, you make connections, call in favors, ask for help, or drum up support for a course of action. You can use your contacts’ resources or aid as RESERVES for the next mission.<br>Name your contact and roll:<br>On 9 or less, your contact will help you, but you’ve got to do a favor or make good on a promise right now. If you don’t, they won’t help you.<br>On 10–19, your contact will help you, but you’ve got to do a favor or make good on a promise afterwards. If you don’t follow through, treat this result as 9 or less next time you get it for the same organization.<br>On 20+, your contact will help you, no strings attached. Treat this result as 10–19 next time you get it for the same organization.<br>To take this action, you need to be within comms range or somewhere you can have a good old-fashioned face-to-face conversation."
+    "name": "Conectar-se",
+    "activation": "Recesso",
+    "terse": "Faça conexões, peça ajuda ou angarie apoio.",
+    "detail": "Quando CONECTAR-SE, você faz conexões, cobra favores, pede ajuda ou angaria apoio para um curso de ação. Você pode usar a ajuda ou os recursos de seus contatos como RESERVAS para a próxima missão.<br>Indique seu contato e role:<br>Com 9 ou menos, seu contato o ajudará, mas você precisa fazer um favor ou cumprir uma promessa agora mesmo. Se não o fizer, ele não ajudará.<br>Com 10–19, seu contato o ajudará, mas você precisará fazer um favor ou cumprir uma promessa depois. Se você não seguir adiante, trate este resultado como 9 ou menos na próxima vez que o obtiver para a mesma organização.<br>Com 20 ou mais, seu contato vai te ajudar, sem nenhuma condição. Trate esse resultado como 10-19 na próxima vez que você obtiver esse resultado para a mesma organização.<br>Para usar essa ação, você precisa estar em distância comunicável ou em algum lugar que você possa ter uma boa e velha conversa cara-a-cara."
   },
   {
     "id": "act_get_creative",
-    "name": "Get Creative",
-    "activation": "Downtime",
-    "terse": "Tweak something or attempt to make something new.",
-    "detail": "When you GET CREATIVE, you tweak something or try to make something new – either a physical item, or a piece of software. Once finished, you can use your new creation as RESERVES.<br>Describe your project and roll:<br>On 9 or less, you don’t make any progress on your project. Next time you get this result for the same project, treat it as a 10–19.<br>On 10–19, you make progress on your project, but don’t quite finish it. You can finish it during your next downtime without rolling, but choose the two things you’re going to need:<br>• Quality materials.<br>• Specific knowledge or techniques.<br>• Specialized tools.<br>• A good workspace.<br>On 20+, you finish your project before the next mission. If it’s especially complex, treat this as 10–19, but only choose one.<br>Your project doesn’t have to be something from the gear list, but it usually can’t be as impactful as a piece of mech gear."
+    "name": "Ser Criativo",
+    "activation": "Recesso",
+    "terse": "Ajuste algo ou tente fazer algo novo.",
+    "detail": "Quando usar SER CRIATIVO, você ajusta algo ou tenta fazer algo novo seja um item físico ou um software. Depois de terminar, você pode usar sua nova criação como RESERVAS.<br>Descreva seu projeto e role:<br>Com 9 ou menos, você não faz nenhum progresso em seu projeto. Da próxima vez que obtiver esse resultado para o mesmo projeto, trate-o como 10-19.<br>Com 10–19, você progride em seu projeto, mas não o termina. Você pode terminá-lo durante o próximo recesso sem rolar, mas escolha as duas coisas que você vai precisar:<br>• Materiais de qualidade.<br>• Conhecimentos ou técnicas específicas.<br>• Ferramentas especializadas.<br>• Um bom espaço de trabalho.<br>Com 20 ou mais, você termina seu projeto antes da próxima missão. Se for especialmente complexo, trate a rolagem como 10-19, mas escolha apenas um.<br>Seu projeto não precisa ser algo da lista de equipamentos, mas geralmente não pode ser tão impactante quanto um equipamento de mecha."
   },
   {
     "id": "act_get_focused",
-    "name": "Get Focused",
-    "activation": "Downtime",
-    "terse": "Practice, learn, meditate, or call on a teacher.",
-    "detail": "When you GET FOCUSED, you focus on increasing your own skills, training, and self-improvement. You might practice, learn, meditate, or call on a teacher.<br>Name what you want to learn or improve (e.g., a skill, technique, academic subject, or language). The GM will give your pilot a new +2 trigger based on your practice and training. For example, the trigger could be +2 Playing Chess or +2 Dancing. You can also improve a trigger from +2 to +4 or +4 to +6 by taking this downtime action.<br>This action can be used to learn something like starship piloting, cooking, chess, boxing, history, or etiquette. It should usually be a specific non-martial skill or something personal to your character."
+    "name": "Ficar Focado",
+    "activation": "Recesso",
+    "terse": "Pratique, aprenda, medite ou chame um professor.",
+    "detail": "Quando FICAR FOCADO, Você se concentra em aumentar suas próprias habilidades, treinamento e autoaperfeiçoamento. Você pode praticar, aprender, meditar ou chamar um professor.<br>Declare o que você quer aprender ou melhorar (por exemplo, uma habilidade, técnica, assunto acadêmico ou língua). O MJ dará ao seu piloto um novo gatilho +2 com base em sua prática e treinamento. Por exemplo, o gatilho pode ser Jogar Xadrez +2 ou Dançar +2. Você também pode melhorar um gatilho de +2 para +4 ou +4 para +6 executando esta ação de recesso.<br>Esta ação pode ser usada para aprender algo como pilotagem de nave estelar, culinária, xadrez, boxe, história ou etiqueta. Geralmente deve ser uma habilidade não marcial específica ou algo pessoal para seu personagem."
   },
   {
     "id": "act_get_organized",
-    "name": "Get Organized",
-    "activation": "Downtime",
-    "terse": "Start, run, or improve an organization.",
-    "detail": "When you GET ORGANIZED, you start, run, or improve an organization, business, or other venture.<br>State your organization’s purpose or goal, and choose a FOCUS: military, scientific, academic, criminal, humanitarian, industrial, entertainment, or political. It begins with +2 in either EFFICIENCY or INFLUENCE and +0 in the other, with a maximum of +6. EFFICIENCY determines how effectively your organization conducts activities within its scope (e.g., a military organization with high efficiency would be good at combat). INFLUENCE is its size, reach, wealth, and reputation.<br>When your organization directly assists with an activity, you may add either its EFFICIENCY or INFLUENCE as a statistic bonus to your skill check. EFFICIENCY is used when performing activities related to your organization’s FOCUS. INFLUENCE is used when acquiring assets, creating opportunities, or swaying public opinion. Advantages gained with the help of your organization can be used as RESERVES.<br>Each downtime after the first, roll 1d20:<br>On 9 or less, choose one or your organization folds immediately:<br>• Your organization loses 2 EFFICIENCY and 2 INFLUENCE, to a minimum of 0. If both are already at 0, you may not choose this.<br>• Your organization needs to pay debts, make an aggressive move, or get bailed out. You choose which, and the GM decides what that looks like.<br>On 10–19, your organization is stable. It gains +2 EFFICIENCY or INFLUENCE, to a maximum of +6.<br>On 20+, your organization gains +2 EFFICIENCY and +2 INFLUENCE, to a maximum of +6.<br>You must roll for your organization every downtime after starting one, but the roll doesn’t count as a downtime action."
+    "name": "Organizar",
+    "activation": "Recesso",
+    "terse": "Comece, dirija ou melhore uma organização.",
+    "detail": "Quando você ORGANIZAR, Você começa, dirige ou melhora uma organização, negócio ou outro empreendimento.<br>Declare o propósito ou objetivo de sua organização e escolha um Foco: militar, científico, acadêmico, criminal, humanitário, industrial, entretenimento ou político. Ela começa com +2 em EFICIÊNCIA ou INFLUÊNCIA e +0 na outra, com máximo de +6. A EFICIÊNCIA determina a eficácia com que sua organização conduz as atividades dentro de seu escopo (por exemplo, uma organização militar com alta eficiência seria boa em combate). INFLUÊNCIA é seu tamanho, alcance, riqueza e reputação.<br>Quando sua organização auxiliar diretamente em uma atividade, você pode adicionar sua EFICIÊNCIA OU INFLUÊNCIA como um bônus para seu teste de perícia. A EFICIÊNCIA é usada ao realizar atividades relacionadas ao Foco da sua organização. INFLUÊNCIA é usada ao adquirir ativos, criar oportunidades ou influenciar a opinião pública. As vantagens obtidas com a ajuda de sua organização podem ser usadas como RESERVAS.<br>A cada recesso após o primeiro, role:<br>Com 9 ou menos, escolha um ou sua organização se desfaz imediatamente:<br>• Sua organização perde 2 de EFICIÊNCIA e 2 de INFLUÊNCIA, até um mínimo de 0. Se ambos já estiverem em 0, você não pode escolher isso.<br>• Sua organização precisa pagar dívidas, fazer um movimento agressivo, ou ser resgatada. Você escolhe qual, e o MJ decide como isso acontece.<br>Com 10–19, sua organização está estável. Ela adquire +2 EFICIÊNCIA ou INFLUÊNCIA, até um máximo de +6.<br>Com 20 ou mais, sua organização adquire +2 EFICIÊNCIA e +2 INFLUÊNCIA, até um máximo de +6.<br>Após iniciar cada recesso, você precisa rolar para sua organização, mas o teste não conta como uma ação de recesso."
   },
   {
     "id": "act_power_at_a_cost",
-    "name": "Power at a Cost",
-    "activation": "Downtime",
-    "terse": "Gain rewards, opportunities, or resources.",
-    "detail": "When you seek POWER AT A COST, you’re trying to get your hands on something.<br>Name what you want. You can definitely get it, but depending on the outlandishness of the request, the GM chooses one or two:<br>• It’s going to take a lot more time than you thought.<br>• It’s going to be really damn risky.<br>• You’ll have to have to give something up or leave something behind (e.g., wealth, resources, allies).<br>• You’re going to piss off someone or something important and powerful.<br>• Things are going to go wildly off-plan.<br>• You’ll need more information to proceed safely.<br>• It’s going to fall apart damn soon.<br>• You’ll need more resources, but you know where to find them.<br>• You can get something almost right: a lesser version, or less of it.<br>This is a straightforward way to acquire RESERVES, opportunities, and additional resources. You might want something directly useful for a mission; some‐ thing more abstract, like time, safety, information, allies, or support; something practical, like a base of operations, materials, shelter, or food; or, even something as simple as a damn pack of cigarettes.<br>You can also use POWER AT A COST during missions for similar effects. Other downtime actions generally can’t be used during missions, but your group can adapt them if desired."
+    "name": "Poder a um Custo",
+    "activation": "Recesso",
+    "terse": "Ganhe recompensas, oportunidades ou recursos.",
+    "detail": "Quando busca PODER A UM CUSTO, você está tentando colocar as mãos em algo.<br>Declare o que você quer. Você pode definitivamente obtê-lo, mas dependendo da estranheza do pedido, o MJ escolhe um ou dois:<br>• Vai levar muito mais tempo do que você pensava.<br>• Vai ser muito arriscado.<br>• Você terá que abrir mão de algo ou deixar algo para trás (por exemplo: riqueza, recursos, aliados).<br>• Você vai irritar alguém ou algo importante e poderoso.<br>• As coisas vão sair totalmente fora do planejado.<br>• Você precisará de mais informações para prosseguir com segurança.<br>• Vai desmoronar em breve.<br>• Você precisará de mais recursos, mas sabe onde encontrá-los.<br>• Você pode obter algo quase certo: uma versão menor ou menor quantidade.<br>Esta é uma maneira direta de adquirir RESERVAS, oportunidades e recursos adicionais. Você pode querer algo diretamente útil para uma missão; algo mais abstrato, como tempo, segurança, informação, aliados ou suporte; algo prático, como uma base de operações, materiais, abrigo ou alimentação; ou mesmo algo tão simples como um maldito maço de cigarros.<br>Você também pode usar PODER A UM CUSTO durante as missões para efeitos similares. Outras ações de recesso geralmente não podem ser usadas durante as missões, mas seu grupo pode adaptá-las, se quiser."
   },
   {
     "id": "act_scrounge_and_barter",
-    "name": "Scrounge and Barter",
-    "activation": "Downtime",
-    "terse": "Try and get your hands on some gear or asset.",
-    "detail": "When you SCROUNGE AND BARTER, you try to get your hands on some gear or an asset by dredging the scrapyard, chasing down rumors, bartering in the local market, or hunting around.<br>You might want some better pilot gear, a vehicle, narcotics, goods, or other sundries. It needs to be something physical, but doesn’t necessarily have to be on the gear list. If you get it, you can take it on the next mission as RESERVES.<br>Name what you want and roll:<br>On 9 or less, you get what you want, but choose one:<br>• It was stolen, probably from someone who’s looking for it.<br>• It’s degraded, old, filthy, or malfunctioning.<br>• Someone else has it right now and won’t give it up without force or convincing.<br>On 10–19, you get what you want, but choose the price you need to pay:<br>• Time.<br>• Dignity.<br>• Reputation.<br>• Health, comfort, and wellness. On 20+, you get what you’re looking for, no problem."
+    "name": "Pechinchar ou Trocar",
+    "activation": "Recesso",
+    "terse": "Tente colocar as mãos em algum equipamento ou ativo.",
+    "detail": "Quando PECHINCHAR OU TROCAR, você tenta colocar as mãos em algum equipamento ou um ativo, vasculhando ferros-velhos, negociando no mercado local ou procurando por aí.<br>Você pode querer um equipamento de piloto melhor, um veículo, narcóticos, mercadorias ou outros artigos diversos. Precisa ser algo físico, mas não necessariamente estar na lista de equipamentos. Se você conseguir, poderá levá-lo na próxima missão como RESERVAS.<br>Declare o que você quer e role:<br>Com 9 ou menos, você consegue o que quer, mas escolha um:<br>• Foi roubado, provavelmente de alguém que o está procurando.<br>• Está degradado, velho, sujo ou com defeito.<br>• Outra pessoa o tem agora e não desistirá sem força ou convencimento.<br>Com 10–19, você consegue o que quer, mas escolhe o preço que precisa pagar:<br>• Tempo.<br>• Dignidade.<br>• Reputação.<br>• Saúde, conforto e bem-estar.<br>Com 20 ou mais, você consegue o que procura, sem problemas."
   }
 ]

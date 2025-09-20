@@ -1,156 +1,156 @@
 [
   {
     "id": "sk_act_unseen_or_unheard",
-    "name": "Act Unseen or Unheard",
-    "description": "Get somewhere or do something without detection.",
-    "detail": "Get somewhere or do something without being detected, but not necessarily with speed. Hide, sneak, or move quietly. Infiltrate a facility while avoiding security, patrols, or cameras. Perform a quick action or maneuver without being seen or heard, such as picking a pocket, unholstering your gun, or cheating at cards. Wear a disguise.",
+    "name": "Agir Sem Ser Visto ou Ouvido",
+    "description": "Ir a algum lugar ou fazer algo sem ser detectado.",
+    "detail": "Ir a algum lugar ou fazer algo sem ser detectado, mas não necessariamente rápido. Esconder-se, esgueirar-se ou mover-se silenciosamente. Infiltrar-se em uma instalação evitando segurança, patrulhas ou câmeras. Realizar uma ação ou manobra rápida sem ser visto ou ouvido, como bater uma carteira, sacar sua arma do coldre ou trapacear em jogos de cartas. Usar um disfarce.",
     "family": "dex"
   },
   {
     "id": "sk_apply_fists_to_faces",
-    "name": "Apply Fists to Faces",
-    "description": "Fight in open, brutal unarmed combat.",
-    "detail": "Punch someone in the face, or alternately fight in open, brutal unarmed combat, whether it’s a fist fight, martial arts duel, or a huge brawl. This is never subtle, never clean, and probably causes a lot of noise.",
+    "name": "Conduzir Punhos a Faces",
+    "description": "Lutar em combate desarmado, franco e brutal.",
+    "detail": "Socar alguém no rosto ou, alternativamente, lutar em combate desarmado, franco e brutal, seja uma briga de socos, um duelo de artes marciais ou uma enorme confusão. Isso nunca é sutil, nunca é limpo e provavelmente causa muito barulho.",
     "family": "str"
   },
   {
     "id": "sk_assault",
-    "name": "Assault",
-    "description": "Take part in direct and overt combat.",
-    "detail": "Take part in direct and overt combat: fighting your way through a building packed with hostile mercenaries, trading shots between rain-slick trenches, fighting in chaotic microgravity as part of a boarding action, or engaging the enemy in the smoking urban rubble of a city under orbital bombardment — When you assault, you’re always assaulting something (a position, a rival pilot, an enemy force, a group of guards), and it’s always loud, open, direct action.",
+    "name": "Confrontar",
+    "description": "Participar de combate direto e explícito.",
+    "detail": "Tomar parte explicitamente em combate direto: lutar abrindo caminho através de um prédio cheio de mercenários hostis, trocar tiros por cima de trincheiras escorregadias na chuva, lutar em caótica microgravidade como parte de uma ação de abordagem em transporte ou engajar com um inimigo nos destroços urbanos esfumaçados de uma cidade sob bombardeio orbital — Quando você confronta, você está sempre confrontando algo (uma posição, um piloto rival, uma força inimiga, um grupo de guardas), e é sempre uma ação ruidosa, aberta e direta.",
     "family": "str"
   },
   {
     "id": "sk_blow_something_up",
-    "name": "Blow Something Up",
-    "description": "Use explosives to totally wreck something or turn it into an enormous fireball.",
-    "detail": "Use explosives (improvised or otherwise), weapons, or maybe just good old fashion brawn to totally wreck something or turn it into an enormous fireball (maybe a wall, sensor array, outpost, reactor core - the good stuff). Probably not to be used against people unless they’re incidentally in the way.",
+    "name": "Explodir Algo",
+    "description": "Usar explosivos para destruir totalmente alguma coisa ou transformá-la em uma enorme bola de fogo.",
+    "detail": "Usar explosivos (improvisados ou não), armas ou talvez apenas a boa e velha força bruta para destruir totalmente alguma coisa ou transformá-la em uma enorme bola de fogo (talvez uma parede, um conjunto de sensores, um posto avançado, um núcleo de reator - as coisas boas). Provavelmente não deve ser usado contra pessoas, a menos que elas estejam incidentalmente no caminho.",
     "family": "str"
   },
   {
     "id": "sk_charm",
-    "name": "Charm",
-    "description": "Convince a receptive audience or use leverage (money, power, personal benefit) to get your way.",
-    "detail": "To charm, you need a receptive audience, or some kind of promise of leverage (money, power, personal benefit, etc). You can use it when trying to smooth talk your way past guards, get someone on your side, sway a potential benefactor, talk someone down, perform diplomacy between two parties, or blatantly lie to someone. You can also use it when trying to impersonate someone. Charm won’t work on people that aren’t receptive (such as soldiers you are in a gunfight with) or that you don’t have leverage over (promises of safety, money, power, recompense, help, etc). These promises don’t necessarily have to be true but they have to have some weight with your target.",
+    "name": "Persuadir",
+    "description": "Convencer uma plateia receptiva ou usar influência (dinheiro, poder, benefício pessoal) para conseguir o que quer.",
+    "detail": "Para persuadir, você precisa de uma plateia receptiva ou de algum tipo de promessa de vantagem (dinheiro, poder, benefício pessoal, etc.). Você pode usar isso ao tentar passar por guardas com lábia, trazer alguém para o seu lado, influenciar um potencial benfeitor, acalmar alguém, mediar entre duas partes ou mentir descaradamente para alguém. Você também pode usar ao tentar se passar por outra pessoa. A persuasão não funcionará com pessoas que não são receptivas (como soldados com quem você está em um tiroteio) ou sobre as quais você não tem influência (promessas de segurança, dinheiro, poder, recompensa, ajuda, etc.). Essas promessas não precisam ser necessariamente verdadeiras, mas precisam ter algum peso para o seu alvo.",
     "family": "cha"
   },
   {
     "id": "sk_get_a_hold_of_something",
-    "name": "Get a Hold of Something",
-    "description": "Acquire temporary or permanent allies, assets, or connections through wealth or social influence.",
-    "detail": "Acquire useful allies, assets, or connections through wealth or social influence. This could be permanent (buying it or receiving it) or temporary (renting or borrowing help or supplies, etc), and might be harder or easier depending on how much you want to use it. This can’t be used for something that’s normally gated by license level (like mech parts) but could be used for aid, supplies, information, food materials, soldiers, or anything else that has more narrative impact. Typically this is acquired by buying it from a market or requisitioning it from a parent organization.",
+    "name": "Arranjar Algo",
+    "description": "Adquirir aliados, benefícios ou conexões, temporários ou permanentes, através de riqueza ou influência social.",
+    "detail": "Adquirir aliados, benefícios ou conexões úteis através de riqueza ou influência social. Isso pode ser permanente (comprando ou recebendo) ou temporário (alugando ou pegando emprestado ajuda ou suprimentos, etc.), e pode ser mais difícil ou mais fácil dependendo do quanto você quer usar. Isso não pode ser usado para algo que normalmente é limitado por nível de licença (como peças de mecha), mas pode ser usado para ajuda, suprimentos, informações, materiais, comida, soldados ou qualquer outra coisa que tenha mais impacto narrativo. Tipicamente, isso é adquirido comprando em um mercado ou requisitando de uma organização matriz.",
     "family": "cha"
   },
   {
     "id": "sk_get_somewhere_quickly",
-    "name": "Get Somewhere Quickly",
-    "description": "Get somewhere quickly and without complications.",
-    "detail": "Get somewhere without complications and with speed, but not necessarily stealth. Climb, swim, or perform acrobatic maneuvers in an attempt to reach a destination faster than the ‘safe’ way. Fall safely from a great height. Move gracefully in zero-g. Chase or flee, outrun, or out pace a target. Get somewhere faster than anyone else. You can also use this when you want to drive or pilot a vehicle.",
+    "name": "Ir Rápido a Algum Lugar",
+    "description": "Ir rápido a algum lugar e sem sofrer complicações.",
+    "detail": "Ir a algum lugar sem complicações e com velocidade, mas não necessariamente de forma furtiva. Escalar, nadar ou realizar manobras acrobáticas na tentativa de alcançar um destino mais rápido do que pelo caminho 'seguro'. Cair em segurança de uma grande altura. Mover-se graciosamente em gravidade zero. Perseguir ou fugir, correr mais rápido ou superar um alvo. Chegar a algum lugar mais rápido que qualquer outra pessoa. Você também pode usar isso quando quiser dirigir ou pilotar um veículo.",
     "family": "dex"
   },
   {
     "id": "sk_hack_or_fix",
-    "name": "Hack or Fix",
-    "description": "Repair a device or faulty system; alternatively, hack it wide open, or totally wreck, disable or sabotage it.",
-    "detail": "Repair a device or faulty system. Alternately, hack it wide open, or totally wreck, disable or sabotage it. You can use this for hacking or safeguarding electronic systems, such as electronic door locks, computer systems, omninet webs, or NHP coffins.",
+    "name": "Hackear ou Consertar",
+    "description": "Consertar um dispositivo ou sistema com defeito; alternativamente, invadi-lo, ou destruí-lo totalmente, desativando-o ou sabotando-o.",
+    "detail": "Consertar um dispositivo ou sistema com defeito. Alternativamente, invadi-lo, ou destruí-lo totalmente, desativando-o ou sabotando-o. Você pode usar isso para hackear ou proteger sistemas eletrônicos, como fechaduras eletrônicas, sistemas de computador, redes da omninet ou caixões de PNH.",
     "family": "int"
   },
   {
     "id": "sk_invent_or_create",
-    "name": "Invent or Create",
-    "description": "Invent new devices, tools, or approaches to problems.",
-    "detail": "Generally speaking, you need tools and supplies to invent or create something successfully. Use this with many downtime actions to work on projects. You can also use it in the spur of the moment to invent new devices, tools, or approaches to something (improvised explosives, gear, disguises, or some similar).",
+    "name": "Inventar ou Criar",
+    "description": "Inventar novos dispositivos, ferramentas ou abordagens para problemas.",
+    "detail": "De modo geral, você precisa de ferramentas e suprimentos para inventar ou criar algo com sucesso. Use isso com muitas ações de recesso para trabalhar em projetos. Você também pode usar no calor do momento para inventar novos dispositivos, ferramentas ou abordagens para algo (explosivos improvisados, equipamentos, disfarces ou algo semelhante).",
     "family": "int"
   },
   {
     "id": "sk_investigate",
-    "name": "Investigate",
-    "description": "Research a subject, or study something in great detail.",
-    "detail": "Research a subject, or look at something in great detail. If you can’t find information directly, you learn how you can get access to that information. Learn about a subject of historical relevance, or become well-read on a subject. Investigate a mystery or solve a puzzle. Locate a person or object through research or investigation.",
+    "name": "Investigar",
+    "description": "Pesquisar um tópico, ou estudar algo em grande detalhe.",
+    "detail": "Pesquisar um tópico ou observar algo em grande detalhe. Se você não conseguir encontrar informações diretamente, você aprende como pode obter acesso a essa informação. Aprender sobre um tópico de relevância histórica ou se tornar bem versado em um assunto. Investigar um mistério ou resolver um quebra-cabeça. Localizar uma pessoa ou objeto através de pesquisa ou investigação.",
     "family": "int"
   },
   {
     "id": "sk_lead_or_inspire",
-    "name": "Lead or Inspire",
-    "description": "Give an inspiring speech, or motivate a group of people into action.",
-    "detail": "Give an inspiring speech, or motivate a group of people into action. Administer or run an organization efficiently or effectively, such as a company, a ship’s crew, a group of colonists or a mining venture. Effectively command a platoon of soldiers in battle, or (perhaps) an entire army.",
+    "name": "Liderar ou Inspirar",
+    "description": "Fazer um discurso inspirador ou motivar um grupo de pessoas à ação.",
+    "detail": "Dar um discurso inspirador ou motivar um grupo de pessoas à ação. Administrar ou gerir uma organização de forma eficiente ou eficaz, como uma companhia, a tripulação de uma nave, um grupo de colonos ou um empreendimento de mineração. Comandar efetivamente um pelotão de soldados em batalha, ou (talvez) um exército inteiro.",
     "family": "cha"
   },
   {
     "id": "sk_patch",
-    "name": "Patch",
-    "description": "Apply medical knowledge to medicate or diagnose.",
-    "detail": "Apply your medical knowledge to administer medication, bandage a wound, staunch bleeding, suture, cauterize, neutralize poison, or resuscitate. Alternately, you could use it to diagnose or study disease, pathogens, or illness.",
+    "name": "Remendar",
+    "description": "Aplicar conhecimento médico para medicar ou diagnosticar.",
+    "detail": "Aplicar seu conhecimento médico para administrar medicamentos, enfaixar um ferimento, estancar sangramento, suturar, cauterizar, neutralizar venenos ou ressuscitar. Alternativamente, você poderia usá-lo para diagnosticar ou estudar doenças, patógenos ou enfermidades.",
     "family": "int"
   },
   {
     "id": "sk_pull_rank",
-    "name": "Pull Rank",
-    "description": "Get information, resources, or aid from a subordinate.",
-    "detail": "Pull rank on a subordinate, getting information, resources, or aid from them, even unwillingly. You can use this on anyone your social status (noble, celebrity, etc) or military rank would have weight with. Failing this might be risky and could be seen as abusive. You typically can’t pull rank on hostile targets. You could also use this to pretend to have a rank you don’t have, but it’s definitely risky.",
+    "name": "Dar Carteirada",
+    "description": "Obter informações, recursos ou ajuda de um subordinado.",
+    "detail": "Dar carteirada em um subordinado, obtendo informações, recursos ou ajuda deles, mesmo que contra a vontade. Você pode usar isso com qualquer pessoa sobre a qual seu status social (nobre, celebridade, etc.) ou patente militar teria peso. Falhar nisso pode ser arriscado e pode ser visto como abusivo. Você tipicamente não pode dar carteirada em alvos hostis. Você também pode usar isso para fingir ter uma patente que não possui, mas é definitivamente arriscado.",
     "family": "cha"
   },
   {
     "id": "sk_read_a_situation",
-    "name": "Read a Situation",
-    "description": "Look for subtext, motives, or threats in a situation or person.",
-    "detail": "Look for subtext, motive, or threat in a situation or person, often social situations. Use your intuition to learn someone’s motivation, learn who is really in charge, or who is about to do something rash or stupid. Get a gut feeling about a situation or person. Sense if someone is lying to you.",
+    "name": "Ler Situação",
+    "description": "Procurar por subtextos, motivos ou ameaças em uma situação ou pessoa.",
+    "detail": "Procurar por subtextos, motivos ou ameaças em uma situação ou pessoa, muitas vezes em situações sociais. Usar sua intuição para discernir a motivação de alguém, descobrir quem está realmente no comando ou quem está prestes a fazer algo precipitado ou estúpido. Ter um pressentimento sobre uma situação ou pessoa. Sentir se alguém está mentindo para você.",
     "family": "int"
   },
   {
     "id": "sk_show_off",
-    "name": "Show Off",
-    "description": "Do something flashy, cool, or impressive, usually – but not exclusively – with your weapon.",
-    "detail": "Do something flashy, cool, or impressive, usually (but not exclusively) with your weapon, like shooting a very small or rapidly moving target, shooting someone’s hat off or their weapon out of their hand, knocking someone out by throwing a gun at them, performing an acrobatic flourish with a sword, throwing a spear to pin a fleeing target to the ground, and so on.",
+    "name": "Se Exibir",
+    "description": "Fazer algo chamativo, maneiro ou impressionante, geralmente – mas não exclusivamente – com sua arma.",
+    "detail": "Fazer algo chamativo, maneiro ou impressionante, geralmente (mas não exclusivamente) com sua arma, como atirar em um alvo muito pequeno ou em movimento rápido, atirar para tirar o chapéu de alguém ou a arma de sua mão, nocautear alguém jogando uma arma nele, realizar um floreio acrobático com uma espada, jogar uma lança para prender um alvo em fuga no chão, e assim por diante.",
     "family": "dex"
   },
   {
     "id": "sk_spot",
-    "name": "Spot",
-    "description": "Spot details, objects, or people that are hidden or difficult to make out.",
-    "detail": "Spot hidden or difficult to make out details, objects, or people. Spot ambushes, hidden compartments, or disguised individuals. Spy on a target from a distance, or make out the details, shape, and number of objects, vehicles, mechs, or people clearly at a distance. Track people or vehicles.",
+    "name": "Localizar",
+    "description": "Localizar detalhes, objetos ou pessoas que estão escondidos ou difíceis de se ver.",
+    "detail": "Localizar detalhes, objetos ou pessoas escondidos ou difíceis de ver. Notar emboscadas, compartimentos escondidos ou indivíduos disfarçados. Espionar um alvo à distância, ou distinguir os detalhes, forma e número de objetos, veículos, mechas ou pessoas claramente à distância. Rastrear pessoas ou veículos.",
     "family": "int"
   },
   {
     "id": "sk_stay_cool",
-    "name": "Stay Cool",
-    "description": "Perform a task that requires concentration, dexterity, speed, or precision under pressure.",
-    "detail": "Do something that requires concentration, speed, or intense precision under pressure, like picking a lock as your squad trades fire with encroaching guards, avoiding a hostile memetic code while hacking a secure console, carefully disarming an explosive, or unjamming a gun under fire. If you’ve got to do something complicated in a high stress situation without messing up (and possibly not even breaking a sweat) this is the action to use.",
+    "name": "Ficar Frio",
+    "description": "Realizar uma tarefa que requer concentração, destreza, velocidade ou precisão sob pressão.",
+    "detail": "Fazer algo que requer concentração, velocidade ou precisão intensa sob pressão, como arrombar uma fechadura enquanto seu esquadrão troca tiros com guardas que se aproximam, evitar um código memético hostil ao hackear um console seguro, desarmar cuidadosamente um explosivo ou destravar uma arma sob fogo. Se você precisa fazer algo complicado em uma situação de alto estresse sem errar (e possivelmente sem nem suar), esta é a ação a ser usada.",
     "family": "dex"
   },
   {
     "id": "sk_survive",
-    "name": "Survive",
-    "description": "Persevere through harsh, hostile, or unforgiving environments.",
-    "detail": "Persevere through harsh, hostile, or unforgiving environments, such as the vacuum of space, frozen tundra, a pirate enclave, a crime-ridden colony, untamed wilderness, or scorching desert. You most often use survive when you want to take a journey through wilderness environments, navigate, or avoid natural hazards such as carnivorous wildlife, rockfalls, thin ice, or lava fields. Alternately you could use it to avoid man-made hazards, such as navigating a city safely, or avoiding dangerous areas of a space station. You could also use it when testing personal endurance, such as shaking off poison or alcohol.",
+    "name": "Sobreviver",
+    "description": "Persistir através de um ambiente duro, hostil ou implacável.",
+    "detail": "Persistir através de ambientes duros, hostis ou implacáveis, como o vácuo do espaço, tundra congelada, um enclave pirata, uma colônia dominada pelo crime, natureza selvagem ou deserto escaldante. Você geralmente usa sobreviver quando quer fazer uma jornada por ambientes selvagens, navegar ou evitar perigos naturais como fauna carnívora, deslizamentos de rochas, gelo fino ou campos de lava. Alternativamente, você pode usá-lo para evitar perigos criados pelo homem, como navegar por uma cidade com segurança ou evitar áreas perigosas de uma estação espacial. Você também pode usá-lo ao testar a resistência pessoal, como se livrar de veneno ou álcool.",
     "family": "str"
   },
   {
     "id": "sk_take_control",
-    "name": "Take Control",
-    "description": "Use force, violence, presence of will, or direct action to take control of something.",
-    "detail": "Use force, violence, presence of will, or direct action to take control of something. This is often something concrete, like an object someone is holding. You could take control of someone’s gun or a keycard they have on their person. You can additionally can take control of a situation to force those present to listen, calm down, stop moving, or stop what they’re doing (perhaps for their benefit), though you can’t necessarily force them to do anything further without threatening them. Taking control is never subtle.",
+    "name": "Tomar Controle",
+    "description": "Usar força, violência, presença de vontade ou ação direta para tomar o controle de algo.",
+    "detail": "Usar força, violência, presença de vontade ou ação direta para tomar o controle de algo. Isso geralmente é algo concreto, como um objeto que alguém está segurando. Você pode tomar o controle da arma de alguém ou de um cartão-chave que eles tenham consigo. Adicionalmente, você pode tomar o controle de uma situação para forçar os presentes a ouvir, se acalmar, parar de se mover ou parar o que estão fazendo (talvez para o bem deles), embora não possa necessariamente forçá-los a fazer mais nada sem ameaçá-los. Tomar o controle nunca é sutil.",
     "family": "str"
   },
   {
     "id": "sk_take_someone_out",
-    "name": "Take Someone Out",
-    "description": "Kill or disable someone quickly and quietly.",
-    "detail": "Kill or disable someone quickly and quietly, from up close and personal or from a distance, probably before they even notice. This is probably a single person but could be two people relatively close together (any more is sort of stretching it and definitely risky). If you’re looking down a sniper scope at a target, preparing to nerve pinch a guard to knock them out instantly, quick-drawing during a gun duel, or dropping from a ceiling to slit a throat, this is the action to use.",
+    "name": "Apagar Alguém",
+    "description": "Matar ou incapacitar alguém rápida e silenciosamente.",
+    "detail": "Matar ou incapacitar alguém rápida e silenciosamente, de perto e pessoalmente ou à distância, provavelmente antes mesmo que percebam. Isso provavelmente é uma única pessoa, mas poderiam ser duas pessoas relativamente próximas (mais do que isso é forçar a barra e definitivamente arriscado). Se você está olhando por uma mira de sniper para um alvo, se preparando para aplicar um aperto de nervo em um guarda para nocauteá-lo instantaneamente, sacando rápido durante um duelo de armas ou caindo de um teto para cortar uma garganta, esta é a ação a ser usada.",
     "family": "dex"
   },
   {
     "id": "sk_threaten",
-    "name": "Threaten",
-    "description": "Use force or threats to make someone do what you want.",
-    "detail": "Use force or threats of force to get someone to do what you want them to do. Name what you want someone to do and what you’re going to do to them if they don’t listen to you. This could also be blackmail, leverage, or something similarly nasty. Threatening someone can be very high risk but very effective if successful - either way there’s likely no repairing the relationship afterwards. If you threaten someone unsuccessfully, your threats have no further effect on them unless you change something about the situation (as with all other skill checks).",
+    "name": "Ameaçar",
+    "description": "Usar força ou ameaças para obrigar alguém a fazer o que você quer.",
+    "detail": "Usar força ou ameaças de força para fazer alguém fazer o que você quer que ele faça. Diga o que você quer que alguém faça e o que você vai fazer com ele se não obedecer. Isso também pode ser chantagem, influência ou algo igualmente desagradável. Ameaçar alguém pode ser de altíssimo risco, mas muito eficaz se bem-sucedido - de qualquer forma, provavelmente não há como reparar o relacionamento depois. Se você ameaçar alguém sem sucesso, suas ameaças não terão mais efeito sobre ele, a menos que você mude algo na situação (como em todos os outros testes de perícia).",
     "family": "str"
   },
   {
     "id": "sk_word_on_the_street",
-    "name": "Word on the Street",
-    "description": "Get gossip, news, or hearsay from the streets, or from a particular social scene.",
-    "detail": "Get gossip, news, or hearsay from the streets. What you get depends on what ‘streets’ you are getting word from (high society, low society, hearsay, military chatter, etc). This probably takes a lot less time than investigating something in detail, but the information might be more qualitative or colored by opinion (sometimes that might be useful). You can always learn where the information came from or who to go to next.",
+    "name": "Coletar Rumores",
+    "description": "Pegar fofocas, notícias ou boatos das ruas ou de uma cena social particular.",
+    "detail": "Pegar fofocas, notícias ou boatos das ruas. O que você obtém depende de quais 'ruas' você está obtendo a informação (alta sociedade, baixa sociedade, boatos, conversas militares, etc.). Isso provavelmente leva muito menos tempo do que investigar algo em detalhes, mas a informação pode ser mais qualitativa ou colorida pela opinião (às vezes isso pode ser útil). Você sempre pode descobrir de onde veio a informação ou a quem procurar em seguida.",
     "family": "cha"
   }
 ]

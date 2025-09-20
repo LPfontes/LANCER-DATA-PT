@@ -1,27 +1,27 @@
 [
   {
     "id": "missing_weaponmod",
-    "name": "ERR: DATA NOT FOUND",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
     "sp": 1,
     "allowed_types": ["Melee"],
-    "source": "GMS",
-    "license": "GMS",
+    "source": "SMG",
+    "license": "SMG",
     "license_level": 1,
-    "effect": "COMP/CON is unable to retrieve the data necessary to furnish this System. This is likely the result of a missing or outdated content pack.",
-    "description": "COMP/CON is unable to retrieve the data necessary to furnish this System. This is likely the result of a missing or outdated content pack.",
+    "effect": "O COMP/CON não consegue recuperar os dados necessários para fornecer este Sistema. Isso provavelmente é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "description": "O COMP/CON não consegue recuperar os dados necessários para fornecer este Sistema. Isso provavelmente é resultado de um pacote de conteúdo ausente ou desatualizado.",
     "tags": [],
     "license_id": ""
   },
   {
     "id": "wm_thermal_charge",
-    "name": "Thermal Charge",
+    "name": "Carga Térmica",
     "sp": 2,
     "allowed_types": ["Melee"],
-    "source": "IPS-N",
+    "source": "EIP-EN",
     "license": "Nelson",
     "license_level": 2,
-    "effect": "On a hit with the weapon this mod is applied to, expend a charge as a free action to activate its detonator and deal +1d6 explosive bonus damage.",
-    "description": "One popular modification to the classic war pike involves replacing the long, armor-piercing pike head with a disposable, impact-triggered explosive charge. On penetration, the pike’s head is severed from the shaft – moments later, the embedded pike head detonates in a conical explosion from the point forward. Spare thermal charges are stable, and transported in external tube magazines.<br>IPS-N also makes thermal charges compatible with GMS’s range of blades, hammers, and picks.",
+    "effect": "Em um acerto com a arma em que esta modificação está aplicada, gaste uma carga como uma ação livre para ativar seu detonador e causar +1d6 de dano bônus explosivo.",
+    "description": "Uma modificação popular da clássica lança de guerra envolve a substituição da longa ponta perfurante da lança por uma carga explosiva descartável acionada por impacto. Na penetração, a ponta da lança é separada do cabo – momentos depois, a ponta embutida detona em uma explosão cônica a partir do ponto de impacto. As cargas térmicas sobressalentes são estáveis e transportadas em carregadores tubulares externos.<br>A EIP-EN também fabrica cargas térmicas compatíveis com a linha de lâminas, martelos e picaretas da SMG.",
     "tags": [
       {
         "id": "tg_limited",
@@ -41,14 +41,14 @@
   },
   {
     "id": "wm_uncle_class_comp_con",
-    "name": "UNCLE-Class Comp/Con",
+    "name": "Comp/Con Classe-UNCLE",
     "sp": 3,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
-    "source": "IPS-N",
+    "source": "EIP-EN",
     "license": "Raleigh",
     "license_level": 3,
-    "effect": "Your UNCLE-class COMP/CON has control of the weapon this mod is applied to and its associated systems.<br>1/turn, you can attack at +2 difficulty with UNCLE’s weapon as a free action. UNCLE can’t use weapons that have already been used this turn, and any weapon UNCLE attacks with can’t be used again until the start of your next turn.<br>UNCLE isn’t a full NHP, so cannot enter cascade.",
-    "description": "IPS-N’s UNCLE COMP/CON system is the result of the DARKSTAR-2 program, a temporary project that sought to develop more advanced smart weapons. Early prototypes were hampered by a combination of high power-draw, unstable conditioning, and frustrating single-task orientation that eventually saw the project shuttered.<br>While IPS-N is no longer developing new iterations of UNCLE, they still have a stock of QA-approved legacy systems accessible to qualified pilots.<br>Pilots lucky enough to field test models swear by UNCLE’s task efficiency and parallel-track reasoning, though the outdated COMP/CONs are known for their somewhat unstable personalities.",
+    "effect": "Seu COMP/CON classe-UNCLE tem controle da arma em que esta modificação está aplicada e de seus sistemas associados.<br>1/turno, você pode atacar com +2 de DIFICULDADE com a arma do UNCLE como uma ação livre. O UNCLE não pode usar armas que já foram usadas neste turno, e qualquer arma com a qual o UNCLE ataque não pode ser usada novamente até o início do seu próximo turno.<br>O UNCLE não é uma PNH completa, então não pode entrar em cascata.",
+    "description": "O sistema COMP/CON UNCLE da EIP-EN é o resultado do programa DARKSTAR-2, um projeto temporário que buscava desenvolver armas inteligentes mais avançadas. Os primeiros protótipos foram prejudicados por uma combinação de alto consumo de energia, condicionamento instável e uma orientação frustrante para uma única tarefa que acabou levando ao fechamento do projeto.<br>Embora a EIP-EN não esteja mais desenvolvendo novas iterações do UNCLE, eles ainda têm um estoque de sistemas legados aprovados pelo CQ, acessíveis a pilotos qualificados.<br>Pilotos com a sorte de testar modelos em campo juram pela eficiência de tarefa e raciocínio paralelo do UNCLE, embora os COMP/CONs desatualizados sejam conhecidos por suas personalidades um tanto instáveis.",
     "tags": [
       {
         "id": "tg_unique"
@@ -65,14 +65,14 @@
   },
   {
     "id": "wm_throughbolt_rounds",
-    "name": "Throughbolt Rounds",
+    "name": "Munições Transfixantes",
     "sp": 2,
     "allowed_types": ["CQB", "Cannon", "Rifle"],
-    "source": "IPS-N",
+    "source": "EIP-EN",
     "license": "Tortuga",
     "license_level": 3,
-    "effect": "When you attack with the weapon this mod is applied to, you may fire a throughbolt round instead of attacking normally. Draw a line 3 path from you, passing through terrain or other obstacles – any characters or objects in the path take 2 AP kinetic damage as the projectile punches through them and out the other side. Range, cover, and line of sight for the attack are then measured from the end of this path, continuing in the same direction.",
-    "description": "Throughbolt rounds are a proprietary IPS-N anti-armor invention. When fired, the rounds ignite and project a superheated cone of plasma before them, creating an effect like a miniature lance that easily penetrates multiple targets – even through hard surfaces.",
+    "effect": "Ao atacar com a arma em que esta modificação está aplicada, você pode disparar uma munição transfixante em vez de atacar normalmente. Desenhe uma trajetória de linha 3 a partir de você, passando por terreno ou outros obstáculos – quaisquer personagens ou objetos no caminho sofrem 2 de dano cinético PF enquanto o projétil os perfura e sai pelo outro lado. O ALCANCE, cobertura e linha de visão para o ataque são então medidos a partir do final desta trajetória, continuando na mesma direção.",
+    "description": "As munições transfixantes são uma invenção anti-blindagem proprietária da EIP-EN. Quando disparadas, as munições se inflamam e projetam um cone de plasma superaquecido à sua frente, criando um efeito semelhante a uma lança em miniatura que penetra facilmente múltiplos alvos – mesmo através de superfícies duras.",
     "tags": [
       {
         "id": "tg_unique"
@@ -82,21 +82,21 @@
   },
   {
     "id": "wm_shock_wreath",
-    "name": "Shock Wreath",
+    "name": "Coroa de Choque",
     "sp": 2,
     "allowed_types": ["Melee"],
     "source": "SSC",
     "license": "Metalmark",
     "license_level": 3,
-    "effect": "In addition to its usual damage, 1/round you may activate the wreath as a quick action when you hit a character with the weapon this mod is applied to to cause it to take 1d6 burn. If it already is suffering from burn, it can additionally only draw line of sight to adjacent spaces until the end of its next turn.",
+    "effect": "Além de seu dano usual, 1/rodada você pode ativar a coroa como uma ação rápida ao acertar um personagem com a arma em que esta modificação está aplicada para fazer com que ele sofra 1d6 de queimadura. Se ele já estiver sofrendo de queimadura, ele adicionalmente só pode traçar linha de visão para espaços adjacentes até o final de seu próximo turno.",
     "actions": [
       {
-        "name": "Activate Shock Wreath",
-        "activation": "Quick",
-        "detail": "1/round you may activate your equipped Shock Wreath as a quick action when you hit a character with the weapon it is applied to to cause it to take 1d6 burn. If it already is suffering from burn, it can additionally only draw line of sight to adjacent spaces until the end of its next turn."
+        "name": "Ativar Coroa de Choque",
+        "activation": "Rápida",
+        "detail": "1/rodada você pode ativar sua Coroa de Choque equipada como uma ação rápida ao acertar um personagem com a arma em que ela está aplicada para fazer com que ele sofra 1d6 de queimadura. Se ele já estiver sofrendo de queimadura, ele adicionalmente só pode traçar linha de visão para espaços adjacentes até o final de seu próximo turno."
       }
     ],
-    "description": "A post-fab modification popular among melee combat specialists, Shock Wreathes integrate a bundle of conductive filaments within the blade, point, tip, or surface of a close combat weapon. Paired with a power source – typically in the hilt or lower half of a weapon, but sometimes external – Shock Wreathes give kinetic weapons a thermal edge and a distinctive visual marker: fine lines of white-hot light like filigree, shrouding the modified weapon in shimmering heat.",
+    "description": "Uma modificação pós-fabricação popular entre os especialistas em combate corpo a corpo, as Coroas de Choque integram um feixe de filamentos condutores dentro da lâmina, ponta ou superfície de uma arma de combate próximo. Juntamente com uma fonte de energia – tipicamente no cabo ou na metade inferior de uma arma, mas às vezes externa – as Coroas de Choque dão às armas cinéticas uma vantagem térmica e um marcador visual distinto: finas linhas de luz branca e quente como filigrana, envolvendo a arma modificada em um calor cintilante.",
     "tags": [
       {
         "id": "tg_unique"
@@ -106,14 +106,14 @@
   },
   {
     "id": "wm_stabilizer_mod",
-    "name": "Stabilizer Mod",
+    "name": "Mod de Estabilizador",
     "sp": 2,
     "allowed_types": ["Launcher", "Cannon"],
     "source": "SSC",
     "license": "Monarch",
     "license_level": 2,
-    "effect": "the weapon this mod is applied to gains +5 range and the Ordnance tag.",
-    "description": "Stabilizer mods enhance physical mounts and targeting software, ensuring weapons remain level, steady, and at an appropriate angle regardless of terrain or pilot maneuvers.",
+    "effect": "a arma em que esta modificação está aplicada recebe +5 de ALCANCE e a tag ARTILHARIA.",
+    "description": "Mods de estabilizador aprimoram os encaixes físicos e o software de mira, garantindo que as armas permaneçam niveladas, estáveis e em um ângulo apropriado, independentemente do terreno ou das manobras do piloto.",
     "added_range": [
       {
         "type": "Range",
@@ -129,14 +129,14 @@
   },
   {
     "id": "wm_nanocomposite_adaptation",
-    "name": "Nanocomposite Adaptation",
+    "name": "Adaptação de Nanocompósito",
     "sp": 2,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
-    "source": "HORUS",
+    "source": "HÓRUS",
     "license": "Balor",
     "license_level": 2,
-    "effect": "the weapon this mod is applied to gains Smart and Seeking.",
-    "description": "Nanocomposite weapons take aggressive drone swarms and condense them into individual rounds, a coherent beam, or the edge of a blade.<br>Adapted projectile weapons fire shaped CONSUME/HIVE rounds that shatter on impact, releasing their payload of autonomous nanite maniples. Once freed, the maniples begin eating away at surrounding tissue or superstructure. They proceed until burnout or total target consumption, whichever occurs first. In flight, the maniples are able to hive-link and make slight adjustments to the trajectory of their round, ensuring positive impact.<br>Coherent beam weapons transport maniples directly, while conventional melee weapons are replaced by analogs composed entirely of nanobots.",
+    "effect": "a arma em que esta modificação está aplicada recebe as tags INTELIGENTE e GUIADA.",
+    "description": "Armas de nanocompósito pegam enxames de drones agressivos e os condensam em munições individuais, um feixe coerente ou na lâmina de uma arma.<br>Armas de projétil adaptadas disparam munições moldadas CONSUMIR/COLMEIA que se estilhaçam no impacto, liberando sua carga de manípulos de nanitas autônomos. Uma vez livres, os manípulos começam a corroer o tecido ou a superestrutura circundante. Eles continuam até o esgotamento ou o consumo total do alvo, o que ocorrer primeiro. Em voo, os manípulos são capazes de se conectar em colmeia e fazer pequenos ajustes na trajetória de sua munição, garantindo um impacto positivo.<br>Armas de feixe coerente transportam os manípulos diretamente, enquanto armas corpo a corpo convencionais são substituídas por análogos compostos inteiramente de nanorrobôs.",
     "added_tags": [
       {
         "id": "tg_smart"
@@ -149,26 +149,26 @@
   },
   {
     "id": "wm_phase_ready_mod",
-    "name": "Phase-Ready Mod",
+    "name": "Mod Preparado para Fase",
     "sp": 2,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
-    "source": "HA",
+    "source": "AH",
     "license": "Napoleon",
     "license_level": 2,
-    "effect": "As long as you know the rough location of your target, the weapon this mod is applied to can attack through solid walls and obstructions, doesn’t require line of sight, and ignores all cover, but targets attacked this way count as Invisible.",
-    "description": "As it was named following its first use during the civil hostilities on Luna de Oro, phase-ready ammunition is the “devil’s bullets”. Each round contains a nanoprocessor suite networked with its weapon of origin that calculates and translates the specific nature of that round’s superpositional relation with a projected future doppelgänger that manifests in the space immediately before its intended target. To put it simply, phase-ready rounds, when fired, exist in two places at once: exiting the barrel of the weapon they were fired from, and directly in front of the target, prior to impact. The prime round may never hit its target, but given it already exists at the moment of impact, the doppelgänger round will reliably reach its mark.",
+    "effect": "Desde que você saiba a localização aproximada do seu alvo, a arma em que esta modificação está aplicada pode atacar através de paredes e obstruções sólidas, não requer linha de visão e ignora toda a cobertura, mas os alvos atacados desta forma contam como INVISÍVEIS.",
+    "description": "Como foi nomeada após seu primeiro uso durante as hostilidades civis em Luna de Oro, a munição preparada para fase são as 'balas do diabo'. Cada munição contém um conjunto de nanoprocessadores em rede com sua arma de origem que calcula e traduz a natureza específica da relação superposicional dessa munição com um doppelgänger futuro projetado que se manifesta no espaço imediatamente antes de seu alvo pretendido. Simplificando, as munições preparadas para fase, quando disparadas, existem em dois lugares ao mesmo tempo: saindo do cano da arma de onde foram disparadas e diretamente em frente ao alvo, antes do impacto. A munição principal pode nunca atingir seu alvo, mas, como já existe no momento do impacto, a munição doppelgänger atingirá seu alvo de forma confiável.",
     "license_id": "mf_napoleon"
   },
   {
     "id": "wm_paracausal_mod",
-    "name": "Paracausal Mod",
+    "name": "Mod Paracausal",
     "sp": 4,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
-    "source": "HA",
+    "source": "AH",
     "license": "Saladin",
     "license_level": 3,
-    "effect": "This weapon gains Overkill, and its damage can’t be reduced in any way, including by other effects and systems (such as Resistance, Armor, etc).",
-    "description": "Paracausal weapons are a headache for military planners; their precise A–Z function is often obscured, though they consistently produce the same “Z” output per “A” input.<br>The first reports of unregulated paracausal weaponry occurred during the civil engagements on Tian Shen. System-local forces received sealed magazines with directions to be loaded and fired as normal, although inspection of the magazines’ contents was prohibited on grounds that it would “damage the payload”. Helmet and gun cam footage do not betray the anomalous effects of this ordnance, though after-action reports uncovered a seemingly minor, though incredibly odd fact: every single trooper outfitted with this paracausal ammunition scored a 100% positive impact rate.<br>Union has scheduled all unregulated paracausal weapons and ammunition for retrieval, and the bureau is currently investigating Harrison Armory for its role in the development of the technology. Despite this, paracausal ammunition is still in use, as shipments and codes continue to leak to interested parties.",
+    "effect": "Esta arma recebe a tag EXAGERO, e seu dano não pode ser reduzido de forma alguma, incluindo por outros efeitos e sistemas (como RESISTÊNCIA, ARMADURA, etc.).",
+    "description": "Armas paracausais são uma dor de cabeça para os planejadores militares; sua função precisa de A a Z é frequentemente obscurecida, embora produzam consistentemente a mesma saída 'Z' por entrada 'A'.<br>Os primeiros relatos de armamento paracausal não regulamentado ocorreram durante os combates civis em Tian Shen. Forças locais do sistema receberam carregadores selados com instruções para serem carregados e disparados normalmente, embora a inspeção do conteúdo dos carregadores fosse proibida sob a justificativa de que 'danificaria a carga útil'. Imagens de câmeras de capacete e de armas não revelam os efeitos anômalos desta munição, embora relatórios pós-ação tenham descoberto um fato aparentemente menor, mas incrivelmente estranho: cada soldado equipado com esta munição paracausal obteve uma taxa de impacto positivo de 100%.<br>A União programou todas as armas e munições paracausais não regulamentadas para recuperação, e o bureau está atualmente investigando o Arsenal Harrison por seu papel no desenvolvimento da tecnologia. Apesar disso, a munição paracausal ainda está em uso, pois remessas e códigos continuam a vazar para partes interessadas.",
     "added_tags": [
       {
         "id": "tg_overkill"

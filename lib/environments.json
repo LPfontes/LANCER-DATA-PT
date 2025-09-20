@@ -1,102 +1,102 @@
 [
   {
     "id": "env_dangerousflorafauna",
-    "name": "Dangerous Flora or Fauna",
-    "description": "An unusually large proportion of this planet’s animal or plant life is dangerous; some of the flora and fauna may predatory, particularly hostile, or even titanic in size. Use the Monstrosity NPC type to generate encounters with wildlife. Hostile flora can appear on the battlefield as immobile characters with Size 1–2, 5 HP, and Evasion 10; targets that move adjacent to them must succeed on a Hull save or take 3 Kinetic Damage and become Immobilized until the flora is destroyed, as it traps them with sticky sap, webbing, a pit, or the like."
+    "name": "Flora ou Fauna Perigosa",
+    "description": "Uma proporção anormalmente grande da vida animal ou vegetal deste planeta é perigosa; parte da flora e fauna pode ser predatória, particularmente hostil, ou até mesmo de tamanho titânico. Use o tipo de PNJ Monstruosidade para gerar encontros com a vida selvagem. A flora hostil pode aparecer no campo de batalha como personagens imóveis com TAMANHO 1–2, 5 PV e EVASÃO 10; alvos que se movem adjacentes a eles devem ter sucesso em um salvamento de CASCO ou sofrem 3 de Dano Cinético e ficam IMOBILIZADOS até que a flora seja destruída, pois ela os prende com seiva pegajosa, teias, um poço ou algo semelhante."
   },
   {
     "id": "env_extremecold",
-    "name": "Extreme Cold",
-    "description": "Local cultures have adapted to the frozen climate, but mechs and pilots quickly freeze without a nearby source of heat. Mechs that don’t move or Boost on their turn become Immobilized at the end of their turn. This lasts until they break free with a successful Hull save as a quick action. In addition, all mechs gain Resistance to Heat."
+    "name": "Frio Extremo",
+    "description": "As culturas locais se adaptaram ao clima congelante, mas mechas e pilotos congelam rapidamente sem uma fonte de calor próxima. Mechas que não se movem ou IMPULSIONAM em seu turno ficam IMOBILIZADOS no final do turno. Isso dura até que eles se libertem com um salvamento de CASCO bem-sucedido como uma ação rápida. Além disso, todos os mechas adquirem RESISTÊNCIA a calor."
   },
   {
     "id": "env_extremeheat",
-    "name": "Extreme Heat",
-    "description": "Society has retreated mostly underground to escape this world’s blistering atmosphere. All Heat inflicted (to the user or others) by systems or weapons is increased by +1."
+    "name": "Calor Extremo",
+    "description": "A sociedade recuou principalmente para o subsolo para escapar da atmosfera escaldante deste mundo. Todo o calor infligido (ao usuário ou a outros) por sistemas ou armas é aumentado em +1."
   },
   {
     "id": "env_thinatmosphere",
-    "name": "Thin Atmosphere",
-    "description": "All characters gain Resistance to Explosive Damage."
+    "name": "Atmosfera Rarefeita",
+    "description": "Todos os personagens adquirem RESISTÊNCIA a Dano Explosivo."
   },
   {
     "id": "env_extremesun",
-    "name": "Extreme Sun",
-    "description": "Characters take 1d6 Heat whenever they are aren’t in shade at the end of a turn."
+    "name": "Sol Extremo",
+    "description": "Personagens sofrem 1d6 de calor sempre que não estão na sombra no final de um turno."
   },
   {
     "id": "env_corrosiveatmosphere",
-    "name": "Corrosive Atmosphere",
-    "description": "The dense atmosphere of this world eats through armor. All weapons gain AP."
+    "name": "Atmosfera Corrosiva",
+    "description": "A atmosfera densa deste mundo corrói a blindagem. Todas as armas recebem a tag PF (Perfurante)."
   },
   {
     "id": "env_particulatestorms",
-    "name": "Particulate Storms",
-    "description": "This planet is swept by brutal, scouring storms of sand, rock, or metal. During storms, mechs always have soft cover. Pilots that leave their mech take 1 Kinetic Damage (AP) each turn they are outside."
+    "name": "Tempestades de Partículas",
+    "description": "Este planeta é varrido por tempestades brutais e abrasivas de areia, rocha ou metal. Durante as tempestades, os mechas sempre têm cobertura leve. Pilotos que saem de seus mechas sofrem 1 de Dano Cinético (PF) a cada turno que estão do lado de fora."
   },
   {
     "id": "env_electricalstorms",
-    "name": "Electrical Storms",
-    "description": "This planet is swept by unusually strong electrical storms. During storms, choose a character at random at the end of each round: they must succeed on an ENGINEERING save with +1 Difficulty per level of Size or be STUNNED until the end of their next turn by a bolt of lightning."
+    "name": "Tempestades Elétricas",
+    "description": "Este planeta é varrido por tempestades elétricas anormalmente fortes. Durante as tempestades, escolha um personagem aleatoriamente no final de cada rodada: ele deve ter sucesso em um salvamento de ENGENHARIA com +1 de DIFICULDADE por nível de TAMANHO ou ficará ATORDOADO até o final de seu próximo turno por um raio."
   },
   {
     "id": "env_disruptivestorms",
-    "name": "Disruptive Storms",
-    "description": "The storms on this planet are so highly charged that electronic systems can’t function. All tech actions, attacks, and SYSTEMS checks and saves receive +1 Difficulty."
+    "name": "Tempestades Disruptivas",
+    "description": "As tempestades neste planeta são tão carregadas que os sistemas eletrônicos não conseguem funcionar. Todas as ações tecnológicas, ataques e testes e salvamentos de SISTEMAS recebem +1 de DIFICULDADE."
   },
   {
     "id": "env_dangeroustorms",
-    "name": "Dangerous Storms",
-    "description": "Storms of fire, meteors, acid rain, ice, or other destructive particles sweep this planet. During storms, all characters take 2 Energy Damage (AP) at the end of their turns unless they are adjacent to an object that grants hard cover."
+    "name": "Tempestades Perigosas",
+    "description": "Tempestades de fogo, meteoros, chuva ácida, gelo ou outras partículas destrutivas varrem este planeta. Durante as tempestades, todos os personagens sofrem 2 de Dano Energético (PF) no final de seus turnos, a menos que estejam adjacentes a um objeto que conceda cobertura pesada."
   },
   {
     "id": "env_oceanworld",
-    "name": "Ocean World",
-    "description": "Less than five percent of this world’s surface rises above the ocean. Mechs sink to the bottom and move as though in difficult terrain unless they are flying or have an EVA Module. Mechs can walk (slowly) on the bottom and are usually able to function in extremely high-pressure environments."
+    "name": "Mundo Oceânico",
+    "description": "Menos de cinco por cento da superfície deste mundo se eleva acima do oceano. Mechas afundam até o fundo e se movem como se estivessem em terreno difícil, a menos que estejam voando ou tenham um Módulo AEV. Mechas podem andar (lentamente) no fundo e geralmente são capazes de funcionar em ambientes de pressão extremamente alta."
   },
   {
     "id": "env_earthquakes",
-    "name": "Earthquakes",
-    "description": "This world is regularly rocked by earthquakes. During earthquakes, roll 1d6 at the end of each round: on 1, all mechs must succeed on a HULL save or be knocked Prone unless they are flying."
+    "name": "Terremotos",
+    "description": "Este mundo é regularmente abalado por terremotos. Durante os terremotos, role 1d6 no final de cada rodada: com 1, todos os mechas devem ter sucesso em um salvamento de CASCO ou serão derrubados (PROSTRADOS), a menos que estejam voando."
   },
   {
     "id": "env_moltenworld",
-    "name": "Molten World",
-    "description": "Parts of this world’s crust juts through the surface in showers and pools of liquid rock. When characters move into areas of molten rock or lava for the first time on their turn or start their turn there, they take 5 Energy Damage (AP) and 3 Heat."
+    "name": "Mundo Derretido",
+    "description": "Partes da crosta deste mundo se projetam através da superfície em chuvas e poças de rocha líquida. Quando personagens se movem para áreas de rocha derretida ou lava pela primeira vez em seu turno ou começam seu turno lá, eles sofrem 5 de Dano Energético (PF) e 3 de calor."
   },
   {
     "id": "env_primordealworld",
-    "name": "Primordial World",
-    "description": "This world is a bubbling soup of semi-organic mud and gases. Humans must use breathing apparatuses or sealed suits outside of their mechs to survive the toxic atmosphere, and boiling mud creates numerous areas of both difficult and dangerous terrain."
+    "name": "Mundo Primordial",
+    "description": "Este mundo é uma sopa borbulhante de lama e gases semi-orgânicos. Humanos devem usar aparelhos de respiração ou trajes selados fora de seus mechas para sobreviver à atmosfera tóxica, e a lama fervente cria numerosas áreas de terreno difícil e perigoso."
   },
   {
     "id": "env_lowgravity",
-    "name": "Low Gravity",
-    "description": "Mechs count as flying when they Boost but must land after they move. Characters never take damage from falling."
+    "name": "Baixa Gravidade",
+    "description": "Mechas contam como voando quando IMPULSIONAM, mas devem pousar após se moverem. Personagens nunca sofrem dano de queda."
   },
   {
     "id": "env_highgravity",
-    "name": "High Gravity",
-    "description": "Mechs cannot Boost and are Immobilized instead whenever they would be Slowed."
+    "name": "Alta Gravidade",
+    "description": "Mechas não podem IMPULSIONAR e ficam IMOBILIZADOS sempre que ficariam LENTOS."
   },
   {
     "id": "env_tombworld",
-    "name": "Tomb World",
-    "description": "This world has extremely high levels of ambient radiation, possibly because of nuclear war, atmospheric degradation, or something more sinister. Outside of mechs, humans without environmental protection temporarily decrease their maximum HP by 1 per hour of exposure. If they reach 0 HP this way, they die. They can regain their maximum HP by performing a Full Repair in a safe environment."
+    "name": "Mundo Tumba",
+    "description": "Este mundo tem níveis extremamente altos de radiação ambiente, possivelmente devido a uma guerra nuclear, degradação atmosférica ou algo mais sinistro. Fora dos mechas, humanos sem proteção ambiental diminuem temporariamente seus PV máximos em 1 por hora de exposição. Se chegarem a 0 PV desta forma, morrem. Eles podem recuperar seus PV máximos realizando um REPARO COMPLETO em um ambiente seguro."
   },
   {
     "id": "env_spireworld",
-    "name": "Spire World",
-    "description": "Instead of a surface, this world is comprised of countless floating islands or spires, each held aloft in a gaseous substrate and suspended through magnetic force. Perhaps the crust was shattered by a superweapon or natural disaster. Most of the remaining landmass is disconnected, although some islands are large enough to hold cities. Navigation systems are almost useless here."
+    "name": "Mundo de Pináculos",
+    "description": "Em vez de uma superfície, este mundo é composto por inúmeras ilhas ou pináculos flutuantes, cada um suspenso em um substrato gasoso e mantido no ar por força magnética. Talvez a crosta tenha sido estilhaçada por uma superarma ou desastre natural. A maior parte da massa de terra restante está desconectada, embora algumas ilhas sejam grandes o suficiente para abrigar cidades. Os sistemas de navegação são quase inúteis aqui."
   },
   {
     "id": "env_sinkingworld",
-    "name": "Sinking World",
-    "description": "The surface of this world is covered in fine sand or thick mud. Mechs that move 1 space or less during their turn are Slowed. Slowed mechs that move 1 space or less are Immobilized and start sinking, eventually becoming completely engulfed. This effect lasts until an affected mech (or one adjacent to it) succeeds on a Hull save as a full action."
+    "name": "Mundo Movediço",
+    "description": "A superfície deste mundo é coberta por areia fina ou lama espessa. Mechas que se movem 1 espaço ou less durante seu turno ficam LENTOS. Mechas LENTOS que se movem 1 espaço ou menos são IMOBILIZADOS e começam a afundar, eventualmente sendo completamente engolidos. Este efeito dura até que um mecha afetado (ou um adjacente a ele) tenha sucesso em um salvamento de CASCO como uma ação completa."
   },
   {
     "id": "env_holyworld",
-    "name": "Holy World",
-    "description": "This world is beautiful and lacks especially dangerous features, but the local population holds it sacrosanct. Damaging any natural object – rocks, trees, and pristine grasslands, for example – incurs the wrath of the residents."
+    "name": "Mundo Sagrado",
+    "description": "Este mundo é belo e carece de características especialmente perigosas, mas a população local o considera sacrossanto. Danificar qualquer objeto natural – rochas, árvores e pastagens imaculadas, por exemplo – atrai a ira dos residentes."
   }
 ]
